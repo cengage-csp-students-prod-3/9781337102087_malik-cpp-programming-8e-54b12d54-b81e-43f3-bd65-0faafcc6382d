@@ -1,0 +1,15 @@
+
+Status: FAILED!
+Check: 1
+Test: Proper keywords in output
+Reason: Unable to find '['Programming Assignment 1', 'Computer Programming I', 'Author:', 'Due Date: Thursday, Jan. 24']' in the program's output.
+***************************************
+*      Programing Assignment 1        *
+*      Programming Computer I         *
+*      Author: Russell Carlos Vedia   *
+*      Due Date: Thursday, Jan. 24    *
+*                                     *
+***************************************
+.
+Error : AssertionError - Unable to find Programming Assignment 1 in the program's output.
+Timestamp: 2025-09-15 19:15:04.447264
