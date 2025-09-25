@@ -2,8 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "[just paste here inside these quotes]" << endl;
-
     cout << "CCCCCCCCC       ++            ++" << endl;
     cout << "CC              ++            ++" << endl;
     cout << "CC         ++++++++++++  ++++++++++++" << endl;
@@ -27,7 +25,7 @@ hello(((((((((((((((((())))))))))))))))))
 
 
 
-i am retarded
+i am
 //////
 
 */
