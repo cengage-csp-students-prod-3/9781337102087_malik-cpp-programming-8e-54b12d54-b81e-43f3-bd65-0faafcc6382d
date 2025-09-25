@@ -1,15 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: The output is structured correctly
-Reason: Unable to find '['(\\*){30,}+(\\n)*.+(Programming Assignment 1).+(\\n)*.+(Computer Programming I ).+(\\n)*.+(Author).+(\\n)*.+(Due Date\\:).+.+(\\n)*(\\*){30,}']' in the program's output.
-***************************************
-*      Programming Assignment 1       *
-*      Computer Programming I         *
-*      Author: Russell Carlos Vedia   *
-*      Due Date: Thursday, Jan. 24    *
-*                                     *
-***************************************
-.
-Error : AssertionError - Unable to find (\*){30,}(\n)*.*?(Programming Assignment 1).*?(\n)*.*?(Computer Programming I ).*?(\n)*.*?(Author).*?(\n)*.*?(Due Date\:).*?(\n)*(\*){30,} in the program's output.
-Timestamp: 2025-09-15 19:19:00.022142
+Reason: None
+Timestamp: 2025-09-25 16:27:06.915640
