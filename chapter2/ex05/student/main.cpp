@@ -1,31 +1,38 @@
+
 #include <iostream>
+ using namespace std;
+ int main()
 
 {
 
-int main()
+// constant for PI
+const double PI = 3.14;
 
-cout << "Enter the radius: ";
-
-cin >> radius;
-
-cout << endl;
-
+//declare variable
 double radius;
 double area;
+double circumference; 
 
-using namespace std;
+// Prompt user for imput
+cout << "Enter the radius: ";
+cin >>  radius;
+cout << endl;
+
+// calculation for area and circumference 
+area = PI * radius * radius;
+circumference = 2 * PI * radius;
+
+// output results
+cout << "area = " << area << endl;
+cout << "circumference = " << circumference << endl;
 
 return 0;
 
-cout << "Area = " << area << endl;
-
-area = PI * radius * radius;
-
-circumference = 2 * PI * radius;
-
-cout << "Circumference = " << circumference << endl;
-
-const double PI = 3.14;
-
-double circumference;
 }
+
+
+
+
+
+
+
