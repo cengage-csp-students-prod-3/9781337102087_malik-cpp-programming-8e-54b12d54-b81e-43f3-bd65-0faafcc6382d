@@ -1,0 +1,6 @@
+
+Status: PASSED!
+Check: 1
+Test: Store average of `num1`, `num2`, and `num3` into `average` in one statement
+Reason: average = (num1 + num2 + num3) / 3; + ` was found in the program.None
+Timestamp: 2025-09-26 18:43:01.221956
