@@ -20,6 +20,9 @@ average = 0;
 average = (num1 + num2 + num3) / 3;
 
 //Output Result
+cout << "num1 = " << num1 << endl;
+cout << "num2 = " << num2 << endl;
+cout << "num3 = " << num3 << endl;
 cout << "The average is: " << average << endl; 
 
 return 0;
