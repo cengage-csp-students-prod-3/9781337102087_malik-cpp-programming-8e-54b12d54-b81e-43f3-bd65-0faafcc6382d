@@ -1,0 +1,22 @@
+
+Status: FAILED!
+Check: 1
+Test: Computes correct area test case 1
+Reason: Unable to find '['Area = 317.148']' in the program's output.
+Enter the radius: 
+area = 317.148
+circumference = 63.114
+.
+Error : AssertionError - Unable to find Area = 317.148 in the program's output.
+Timestamp: 2025-09-26 19:21:20.199382
+
+Status: FAILED!
+Check: 2
+Test: Computes correct area test case 2
+Reason: Unable to find '['Area = 28.26']' in the program's output.
+Enter the radius: 
+area = 28.26
+circumference = 18.84
+.
+Error : AssertionError - Unable to find Area = 28.26 in the program's output.
+Timestamp: 2025-09-26 19:21:20.201412
