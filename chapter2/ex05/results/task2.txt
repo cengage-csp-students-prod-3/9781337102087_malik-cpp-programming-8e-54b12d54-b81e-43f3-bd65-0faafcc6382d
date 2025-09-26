@@ -1,22 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Computes correct circumference test case 1
-Reason: Unable to find '['Circumference = 63.114']' in the program's output.
-Enter the radius: 
-area = 317.148
-circumference = 63.114
-.
-Error : AssertionError - Unable to find Circumference = 63.114 in the program's output.
-Timestamp: 2025-09-26 19:21:20.487677
+Reason: None
+Timestamp: 2025-09-26 21:41:02.647414
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Computes correct circumference test case 2
-Reason: Unable to find '['Circumference = 18.84']' in the program's output.
-Enter the radius: 
-area = 28.26
-circumference = 18.84
-.
-Error : AssertionError - Unable to find Circumference = 18.84 in the program's output.
-Timestamp: 2025-09-26 19:21:20.489678
+Reason: None
+Timestamp: 2025-09-26 21:41:02.649201
