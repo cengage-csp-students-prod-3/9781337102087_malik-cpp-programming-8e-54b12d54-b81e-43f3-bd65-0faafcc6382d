@@ -1,0 +1,12 @@
+
+Status: PASSED!
+Check: 1
+Test: Variable `studyHours` declared of type `double`
+Reason: double studyHours; + ` was found in the program.None
+Timestamp: 2025-09-27 00:50:55.025737
+
+Status: PASSED!
+Check: 2
+Test: Variable `name` declared of type `string`
+Reason: string name; + ` was found in the program.None
+Timestamp: 2025-09-27 00:50:55.025998
