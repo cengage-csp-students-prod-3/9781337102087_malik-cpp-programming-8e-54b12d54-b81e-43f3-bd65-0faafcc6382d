@@ -1,24 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Test case 1
-Reason: Unable to find '['422.4']' in the program's output.
-Capacity: GallonsMPG: MilesAutomobile can be driven for 0 miles without refueling
-.
-Error : AssertionError - Unable to find a number close enough to 422.4 (+/-0.00) in the program's output.
-Timestamp: 2025-09-28 18:53:40.919530
+Reason: None
+Timestamp: 2025-09-28 18:55:17.075192
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Test case 2
-Reason: Unable to find '['1408.26']' in the program's output.
-Capacity: GallonsMPG: MilesAutomobile can be driven for 1400 miles without refueling
-.
-Error : AssertionError - Unable to find a number close enough to 1408.26 (+/-0.00) in the program's output.
-Timestamp: 2025-09-28 18:53:40.922009
+Reason: None
+Timestamp: 2025-09-28 18:55:17.077301
 
 Status: PASSED!
 Check: 3
 Test: Test case 3
 Reason: None
-Timestamp: 2025-09-28 18:53:40.924461
+Timestamp: 2025-09-28 18:55:17.079274
