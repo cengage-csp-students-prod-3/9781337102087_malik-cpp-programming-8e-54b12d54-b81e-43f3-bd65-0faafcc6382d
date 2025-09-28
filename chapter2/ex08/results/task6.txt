@@ -3,4 +3,4 @@ Status: PASSED!
 Check: 1
 Test: Prompt for input and store input in `name` variable
 Reason: cin >> name + ` was found in the program.None
-Timestamp: 2025-09-28 00:42:28.132760
+Timestamp: 2025-09-28 00:49:00.516967

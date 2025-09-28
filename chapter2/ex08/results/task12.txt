@@ -1,16 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Output Employee Pay Information"
-Reason: Unable to find '['Name:', 'Pay Rate: $12.5', 'Hours Worked: 11.1', 'Salary: $138.75']' in the program's output.
-Input two integers: Enter last name: Enter decimal between (0-70): The value of num1 is: 10
-The value of num2 is: 1
-The value of newNum = 21
-The new value of newNum: 32
-Name: Smith
-Pay Rate: $12.5
-Hours Worked: 11.1
-Salary: $ 138.75
-.
-Error : AssertionError - Unable to find Salary: $138.75 in the program's output.
-Timestamp: 2025-09-28 00:42:29.851154
+Reason: None
+Timestamp: 2025-09-28 00:49:02.286018
