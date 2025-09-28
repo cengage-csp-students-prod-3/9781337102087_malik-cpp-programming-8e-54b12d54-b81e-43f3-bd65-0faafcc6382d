@@ -6,7 +6,7 @@ int main()
 
     double number;
 
-    cout << "Enter decimal value: " << endl;
+    cout << "Enter decimal value: ";
     cin >> number;
 
 
