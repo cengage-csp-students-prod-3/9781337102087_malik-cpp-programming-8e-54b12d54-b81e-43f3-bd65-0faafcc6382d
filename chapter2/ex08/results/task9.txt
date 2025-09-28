@@ -1,0 +1,16 @@
+
+Status: FAILED!
+Check: 1
+Test: Circle object's dimensions were printed to the console
+Reason: Unable to find '['The value of num1 = 10 and the value of num2 = 1.']' in the program's output.
+Input two integers: Enter last name: Enter decimal between (0-70): The value of num1 is: 10
+The value of num2 is: 1
+The value of newNum = 21
+The new value of newNum: 32
+Name: Smith
+Pay Rate: $12.5
+Hours Worked: 11.1
+Salary: $ 138.75
+.
+Error : AssertionError - Unable to find The value of num1 = 10 and the value of num2 = 1. in the program's output.
+Timestamp: 2025-09-28 00:42:28.987178

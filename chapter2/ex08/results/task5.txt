@@ -1,0 +1,12 @@
+
+Status: PASSED!
+Check: 1
+Test: Prompt for input and store input in `num1` variable
+Reason: cin >> num1 + ` was found in the program.None
+Timestamp: 2025-09-28 00:42:27.844017
+
+Status: PASSED!
+Check: 2
+Test: Prompt for input and store input in `num2` variable
+Reason: cin >> num1 >> num2 + ` was found in the program.None
+Timestamp: 2025-09-28 00:42:27.844307
