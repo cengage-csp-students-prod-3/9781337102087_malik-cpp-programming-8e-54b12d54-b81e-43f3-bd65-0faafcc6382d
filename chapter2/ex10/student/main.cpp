@@ -12,12 +12,12 @@ int rounded;
 cout << "input five decimal numbers:";
 cin >> num1 >> num2 >> num3 >> num4 >> num5;
 
-result = (num1 + num2 + num3 + num4 + num5)
+result = (num1 + num2 + num3 + num4 + num5);
 
-rounded = round(result)
+rounded = round(result);
 
 
-cout "Result: " << rounded << endl;
+cout << "Result: " << rounded << endl;
 
 
 
