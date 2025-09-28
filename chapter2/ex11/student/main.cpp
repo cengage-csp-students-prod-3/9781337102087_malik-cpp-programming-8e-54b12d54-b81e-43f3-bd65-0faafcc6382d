@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {
     // Write your main here
-int mpg, capacity, miles;
+double mpg, capacity, miles;
 
 cout << "Capacity: Gallons";
 cin >> capacity;
