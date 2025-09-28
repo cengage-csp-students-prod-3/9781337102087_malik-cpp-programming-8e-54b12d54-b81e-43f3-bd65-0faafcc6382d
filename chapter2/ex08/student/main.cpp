@@ -27,8 +27,8 @@ int main()
 
     wages = RATE * hoursWorked;
     
-    cout << "The value of num1 = " << num1 << endl;
-    cout << "The value of num2 = " << num2 << endl;
+    cout << "The value of num1 = " << num1 
+    << "The value of num2 = " << num2 << "." << endl;
 
     newNum = (num1 * 2) + num2;
     cout << "The value of newNum = " << newNum << endl;
