@@ -17,8 +17,8 @@ int main() {
 
     // calculate input
     sellingPrice = originalprice + markedPercentage/100 * originalprice;
-    salesTax = originalprice + rate/100 * originalprice;
-    finalPrice = originalprice + salesTax + sellingPrice;
+    salesTax = sellingPrice + rate/100;
+    finalPrice = salesTax + sellingPrice;
 
 
     // Data output 
