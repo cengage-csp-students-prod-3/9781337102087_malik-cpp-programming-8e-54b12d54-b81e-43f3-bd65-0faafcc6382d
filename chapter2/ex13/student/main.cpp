@@ -24,7 +24,7 @@ int main() {
     // Data output 
     cout << "The original price = $" << originalprice << endl;
     cout << "The price is marked up by " << markedPercentage << "%" << endl;
-    cout << "The Selling price = " << sellingPrice << endl;
+    cout << "The Selling price = $" << sellingPrice << endl;
     cout << "The sales rate = " << rate << "%" << endl;
     cout << "The sales tax = $" << salesTax << endl;
     cout << "The final price = $" << finalPrice << endl;
