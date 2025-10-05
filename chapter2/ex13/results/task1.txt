@@ -11,7 +11,7 @@ The sales tax = $108.6
 The final price = $338.5
 .
 Error : AssertionError - Unable to find a number close enough to 11.1714 (+/-0.00) in the program's output.
-Timestamp: 2025-10-05 02:50:46.559086
+Timestamp: 2025-10-05 02:52:33.358255
 
 Status: FAILED!
 Check: 2
@@ -25,4 +25,4 @@ The sales tax = $25.8421
 The final price = $80.9965
 .
 Error : AssertionError - Unable to find a number close enough to 2.465 (+/-0.00) in the program's output.
-Timestamp: 2025-10-05 02:50:46.562018
+Timestamp: 2025-10-05 02:52:33.360434
