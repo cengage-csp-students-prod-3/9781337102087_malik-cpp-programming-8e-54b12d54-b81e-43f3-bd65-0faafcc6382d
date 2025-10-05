@@ -1,0 +1,22 @@
+
+Status: FAILED!
+Check: 1
+Test: Test case 1
+Reason: Unable to find '['100', '29.9', '129.9', '8.6', '11.1714', '141.071']' in the program's output.
+Enter the original price of the item: Enter the marked up percentage: Enter the sales tax rate: The original price = $ 100
+The price is marked up by  %29.9
+Selling price = 129.9
+.
+Error : AssertionError - Unable to find a number close enough to 8.6 (+/-0.00) in the program's output.
+Timestamp: 2025-10-05 02:37:34.960493
+
+Status: FAILED!
+Check: 2
+Test: Test case 2
+Reason: Unable to find '['23.95', '30.29', '31.204', '7.9', '2.465', '33.669']' in the program's output.
+Enter the original price of the item: Enter the marked up percentage: Enter the sales tax rate: The original price = $ 23.95
+The price is marked up by  %30.29
+Selling price = 31.2045
+.
+Error : AssertionError - Unable to find a number close enough to 7.9 (+/-0.00) in the program's output.
+Timestamp: 2025-10-05 02:37:34.962572
