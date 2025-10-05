@@ -7,11 +7,11 @@ Enter the original price of the item: Enter the marked up percentage: Enter the 
 The price is marked up by 29.9%
 The Selling price = $129.9
 The sales rate = 8.6%
-The sales tax = $108.6
-The final price = $338.5
+The sales tax = $129.986
+The final price = $259.886
 .
 Error : AssertionError - Unable to find a number close enough to 11.1714 (+/-0.00) in the program's output.
-Timestamp: 2025-10-05 02:53:25.720601
+Timestamp: 2025-10-05 03:00:55.361888
 
 Status: FAILED!
 Check: 2
@@ -21,8 +21,8 @@ Enter the original price of the item: Enter the marked up percentage: Enter the 
 The price is marked up by 30.29%
 The Selling price = $31.2045
 The sales rate = 7.9%
-The sales tax = $25.8421
-The final price = $80.9965
+The sales tax = $31.2835
+The final price = $62.4879
 .
 Error : AssertionError - Unable to find a number close enough to 2.465 (+/-0.00) in the program's output.
-Timestamp: 2025-10-05 02:53:25.722730
+Timestamp: 2025-10-05 03:00:55.364044
