@@ -1,21 +1,21 @@
 
 Status: FAILED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-10-07 15:55:43.430454
+Test: Test case 1
+Reason: Unable to find '[' 0.037']' in the program's output.
+Enter the radius of the pizza: Enter the price of the pizza: The price per square inch of the pizza is: $0.0373
+.
+Error : AssertionError - Unable to find  0.037 in the program's output.
+Timestamp: 2025-10-07 16:07:14.702588
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-10-07 15:55:43.430596
+Test: Test case 2
+Reason: None
+Timestamp: 2025-10-07 16:07:14.704856
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-10-07 15:55:43.430678
+Test: Test case 3
+Reason: None
+Timestamp: 2025-10-07 16:07:14.706862
