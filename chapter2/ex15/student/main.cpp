@@ -14,7 +14,7 @@ cout << "Enter the price of the pizza: ";
 cin >> price;
  
 //calculate the price of the pizza per sqaure inch
-area = pi * radius * radius;
+area = PI * radius * radius;
 
 pricePerSqInch = price / area;
 
