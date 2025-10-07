@@ -18,7 +18,7 @@ area = PI * radius * radius;
 
 pricePerSqInch = price / area;
 
-cout << fixed << setprecision(4);
+cout << fixed << setprecision(6);
 cout << "The price per square inch of the pizza is: $" 
  << pricePerSqInch << endl;
  
