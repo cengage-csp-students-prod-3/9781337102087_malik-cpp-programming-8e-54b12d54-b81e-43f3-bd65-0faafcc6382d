@@ -1,0 +1,21 @@
+
+Status: FAILED!
+Check: 1
+Test: Test case 1
+Reason: Unable to find '['465.661']' in the program's output.
+Enter size of the hard drive in GB: Acutal storage capacity: 465.66GB
+.
+Error : AssertionError - Unable to find a number close enough to 465.661 (+/-0.00) in the program's output.
+Timestamp: 2025-10-07 14:57:46.517828
+
+Status: PASSED!
+Check: 2
+Test: Test case 2
+Reason: None
+Timestamp: 2025-10-07 14:57:46.519927
+
+Status: PASSED!
+Check: 3
+Test: Test case 3
+Reason: None
+Timestamp: 2025-10-07 14:57:46.521900
