@@ -1,21 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Test case 1
-Reason: Unable to find '[' 0.037']' in the program's output.
-Enter the radius of the pizza: Enter the price of the pizza: The price per square inch of the pizza is: $0.037302
-.
-Error : AssertionError - Unable to find  0.037 in the program's output.
-Timestamp: 2025-10-07 16:09:33.172333
+Reason: None
+Timestamp: 2025-10-07 16:12:04.613646
 
 Status: PASSED!
 Check: 2
 Test: Test case 2
 Reason: None
-Timestamp: 2025-10-07 16:09:33.174547
+Timestamp: 2025-10-07 16:12:04.616198
 
 Status: PASSED!
 Check: 3
 Test: Test case 3
 Reason: None
-Timestamp: 2025-10-07 16:09:33.176540
+Timestamp: 2025-10-07 16:12:04.618403
