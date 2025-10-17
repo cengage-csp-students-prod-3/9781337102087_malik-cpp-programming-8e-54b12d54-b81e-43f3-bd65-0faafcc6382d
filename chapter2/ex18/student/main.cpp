@@ -14,7 +14,7 @@ const double Clothes_Rate = 0.10;
 const double Supplies_Rate = 0.01;
 const double Bonds_Rate = 0.25;
 const double Parents_Match = 0.50;
-
+const double weeks = 5;
 //Ask user for input
 cout << "Enter your hourly payrate: ";
 cin >> payRate;
@@ -23,7 +23,7 @@ cout << "Enter your numver of hours: ";
 cin >> hoursPerWeek;
 
 //gross and net income calculation
-grossIncome = payRate * hoursPerWeek * 5;
+grossIncome = payRate * hoursPerWeek * weeks;
 netIncome = grossIncome - (grossIncome * Tax_Rate);
 
 
@@ -39,7 +39,7 @@ savingsBonds = remaining * Bonds_Rate;
 parentsBonds = savingsBonds * Parents_Match;
 
 //output statements
-cout << fixed << setprecision(2);
+cout << fixed << setprecision(6);
   cout  << grossIncome    << endl;
     cout  << netIncome      << endl;
     cout  << clothes     << endl;
