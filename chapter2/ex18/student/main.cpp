@@ -40,12 +40,12 @@ parentsBonds = savingsBonds * Parents_Match;
 
 //output statements
 cout << fixed << setprecision(2);
-  cout << "Income before taxes: $" << grossIncome    << endl;
-    cout << "Income after taxes:  $" << netIncome      << endl;
-    cout << "Money spent on clothes: $" << clothes     << endl;
-    cout << "Money spent on school supplies: $" << schoolSupplies << endl;
-    cout << "Money spent on savings bonds: $" << savingsBonds     << endl;
-    cout << "Money parents spent on bonds: $" << parentsBonds     << endl;
+  cout  << grossIncome    << endl;
+    cout  << netIncome      << endl;
+    cout  << clothes     << endl;
+    cout  << schoolSupplies << endl;
+    cout <<  savingsBonds     << endl;
+    cout  << parentsBonds     << endl;
 
     return 0; 
 }
