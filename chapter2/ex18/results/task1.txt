@@ -3,26 +3,26 @@ Status: FAILED!
 Check: 1
 Test: Test case 1
 Reason: Unable to find '['1380', '1186.8', '118.68', '11.868', '264.063', '132.031']' in the program's output.
-Enter your hourly payrate: Enter your numver of hours: Income before taxes: $2400.00
-Income after taxes:  $2064.00
-Money spent on clothes: $206.40
-Money spent on school supplies: $20.64
-Money spent on savings bonds: $459.24
-Money parents spent on bonds: $229.62
+Enter your hourly payrate: Enter your numver of hours: 2400.00
+2064.00
+206.40
+20.64
+459.24
+229.62
 .
 Error : AssertionError - Unable to find a number close enough to 1380 (+/-0.00) in the program's output.
-Timestamp: 2025-10-17 02:14:12.756187
+Timestamp: 2025-10-17 02:20:11.931591
 
 Status: FAILED!
 Check: 2
 Test: Test case 2
 Reason: Unable to find '['2201', '1892.86', '189.286', '18.9286', '421.161', '210.581']' in the program's output.
-Enter your hourly payrate: Enter your numver of hours: Income before taxes: $1550.00
-Income after taxes:  $1333.00
-Money spent on clothes: $133.30
-Money spent on school supplies: $13.33
-Money spent on savings bonds: $296.59
-Money parents spent on bonds: $148.30
+Enter your hourly payrate: Enter your numver of hours: 1550.00
+1333.00
+133.30
+13.33
+296.59
+148.30
 .
 Error : AssertionError - Unable to find a number close enough to 2201 (+/-0.00) in the program's output.
-Timestamp: 2025-10-17 02:14:12.758755
+Timestamp: 2025-10-17 02:20:11.933662
