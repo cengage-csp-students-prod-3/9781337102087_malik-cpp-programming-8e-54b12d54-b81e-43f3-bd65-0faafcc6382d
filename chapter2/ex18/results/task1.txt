@@ -3,7 +3,7 @@ Status: FAILED!
 Check: 1
 Test: Test case 1
 Reason: Unable to find '['1380', '1186.8', '118.68', '11.868', '264.063', '132.031']' in the program's output.
-Enter your hourly payrate: Enter your numver of hours: 2400
+2400
 2064
 206.4
 20.64
@@ -11,13 +11,13 @@ Enter your hourly payrate: Enter your numver of hours: 2400
 229.62
 .
 Error : AssertionError - Unable to find a number close enough to 1380 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 16:40:57.560125
+Timestamp: 2025-10-18 16:43:02.855501
 
 Status: FAILED!
 Check: 2
 Test: Test case 2
 Reason: Unable to find '['2201', '1892.86', '189.286', '18.9286', '421.161', '210.581']' in the program's output.
-Enter your hourly payrate: Enter your numver of hours: 1550
+1550
 1333
 133.3
 13.33
@@ -25,4 +25,4 @@ Enter your hourly payrate: Enter your numver of hours: 1550
 148.296
 .
 Error : AssertionError - Unable to find a number close enough to 2201 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 16:40:57.562211
+Timestamp: 2025-10-18 16:43:02.857727
