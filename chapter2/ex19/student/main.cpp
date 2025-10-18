@@ -1,5 +1,6 @@
 #include <iostream>
 #include <iomanip>
+#include <cmath>
 using namespace std;
 
 int main() {
@@ -21,9 +22,9 @@ cout << "Enter number of nickels: ";
 cin >> numN;
 
 //Penny calculation
-PQ = (numQ * Q) / 100;
-PD = (numD * D) / 100;
-PN = (numN * N) / 100;
+PQ = (numQ * Q) * 100;
+PD = (numD * D) * 100;
+PN = (numN * N) * 100;
 numP = PQ + PD + PN;
     //Output
 cout << "The total value of the coins, expressed in a number of pennies: "
