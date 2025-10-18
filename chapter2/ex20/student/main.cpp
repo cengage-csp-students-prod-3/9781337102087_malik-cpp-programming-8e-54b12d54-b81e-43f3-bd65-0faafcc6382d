@@ -31,14 +31,14 @@ minSellingP = carCost + minAdd;
 maxSellingP = carCost + maxAdd;
 
 //Salesperson's commision range
-minCommision = (minSellingP * commissionP) + fixedCom;
-maxCommision = (maxSellingP * commissionP) + fixedCom;
-
+minCommision = fixedCom + commissionP * (carCost-minAdd);
+maxCommision = fixedCom + commissionP * (carCost-maxAdd);
 //output
-cout << "The minimum and maximum selling price of the car:  " <<
-minSellingP << maxSellingP << endl;
-cout << "The salesperson's commission range:  " << minCommision <<
-maxCommision << endl;
+cout << fixed << setprecision(2);
+cout << "The minimum selling price: $" << minSellingP << endl;
+cout << "The maximum selling price: $" << maxSellingP << endl;
+cout << "The minimum commission: $" << minCommision << endl;
+cout << "The maximum commission: $" << maxCommision << endl;
 
    
     return 0;
