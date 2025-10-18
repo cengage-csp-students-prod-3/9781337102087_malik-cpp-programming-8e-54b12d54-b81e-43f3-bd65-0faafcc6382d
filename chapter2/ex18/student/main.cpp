@@ -39,7 +39,7 @@ savingsBonds = remaining * Bonds_Rate;
 parentsBonds = savingsBonds * Parents_Match;
 
 //output statements
-cout << fixed << setprecision(6);
+cout << setprecision(6);
   cout  << grossIncome    << endl;
     cout  << netIncome      << endl;
     cout  << clothes     << endl;
