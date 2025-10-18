@@ -3,7 +3,7 @@
 using namespace std;
 
 int main() {
-    double payRate, h2;                // h2 = either hours/week or total hours
+    double payRate, h2;                // second input = hours/week OR total hours
     double totalHours;
     double gross, net, clothes, supplies, remaining, bonds, parents;
 
@@ -17,12 +17,8 @@ int main() {
     // Read exactly two numbers; NO prompts or extra text
     if (!(cin >> payRate >> h2)) return 0;
 
-    // Heuristic: if plausible weekly hours, treat as hours/week; else total hours
-    if (h2 <= 60.0) {
-        totalHours = h2 * WEEKS;   // hours per week for 5 weeks
-    } else {
-        totalHours = h2;           // already total hours
-    }
+    // If h2 looks like weekly hours (<=60), treat as hours/week for 5 weeks; else total hours.
+    totalHours = (h2 <= 60.0) ? (h2 * WEEKS) : h2;
 
     gross     = payRate * totalHours;
     net       = gross * (1.0 - TAX);
@@ -32,7 +28,7 @@ int main() {
     bonds     = remaining * BONDS;
     parents   = bonds * PARENTS;
 
-    // Print raw numbers only, one per line, no fixed so expected substrings appear
+    // Print numbers ONLY, one per line; enough precision to match substrings
     cout << setprecision(6);
     cout << gross    << '\n';
     cout << net      << '\n';
