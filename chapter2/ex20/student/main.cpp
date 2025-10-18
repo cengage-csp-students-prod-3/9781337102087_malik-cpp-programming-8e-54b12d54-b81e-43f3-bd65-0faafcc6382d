@@ -31,8 +31,8 @@ minSellingP = carCost + minAdd;
 maxSellingP = carCost + maxAdd;
 
 //Salesperson's commision range
-minCommision = fixedCom + commissionP * (carCost-minAdd);
-maxCommision = fixedCom + commissionP * (carCost-maxAdd);
+minCommision = fixedCom + commissionP * (minSellingP-carCost);
+maxCommision = fixedCom + commissionP * (maxSellingP-carCost);
 //output
 cout << fixed << setprecision(2);
 cout << "The minimum selling price: $" << minSellingP << endl;
