@@ -3,18 +3,22 @@ Status: FAILED!
 Check: 1
 Test: Test case 1
 Reason: Unable to find '['22345', '22500', '92.45', '125']' in the program's output.
-Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum and maximum selling price of the car:  2234522500
-The salesperson's commission range:  469265472520
+Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum selling price: $22345.00
+The maximum selling price: $22500.00
+The minimum commission: $454775.00
+The maximum commission: $451520.00
 .
-Error : AssertionError - Unable to find a number close enough to 22345 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 20:22:29.789572
+Error : AssertionError - Unable to find a number close enough to 92.45 (+/-0.00) in the program's output.
+Timestamp: 2025-10-18 20:26:46.958547
 
 Status: FAILED!
 Check: 2
 Test: Test case 2
 Reason: Unable to find '['33648.3', '34216.1', '269.112', '458.36']' in the program's output.
-Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum and maximum selling price of the car:  33648.334216.1
-The salesperson's commission range:  1.12155e+061.14048e+06
+Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum selling price: $33648.32
+The maximum selling price: $34216.12
+The minimum commission: $1078731.12
+The maximum commission: $1059806.35
 .
 Error : AssertionError - Unable to find a number close enough to 33648.3 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 20:22:29.791700
+Timestamp: 2025-10-18 20:26:46.960716
