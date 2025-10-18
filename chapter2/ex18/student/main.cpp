@@ -24,7 +24,7 @@ cin >> hoursPerWeek;
 
 //gross and net income calculation
 grossIncome = payRate * hoursPerWeek * weeks;
-netIncome = grossIncome - (grossIncome * Tax_Rate);
+netIncome = grossIncome * (1-Tax_Rate);
 
 
 //clothes and school supplies calculation
