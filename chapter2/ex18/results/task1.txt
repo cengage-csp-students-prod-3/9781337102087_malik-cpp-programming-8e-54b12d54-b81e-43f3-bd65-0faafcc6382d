@@ -11,7 +11,7 @@ Enter your hourly payrate: Enter your numver of hours: 2400.000000
 229.620000
 .
 Error : AssertionError - Unable to find a number close enough to 1380 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 15:44:19.108289
+Timestamp: 2025-10-18 15:46:36.224201
 
 Status: FAILED!
 Check: 2
@@ -25,4 +25,4 @@ Enter your hourly payrate: Enter your numver of hours: 1550.000000
 148.296250
 .
 Error : AssertionError - Unable to find a number close enough to 2201 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 15:44:19.110404
+Timestamp: 2025-10-18 15:46:36.226288
