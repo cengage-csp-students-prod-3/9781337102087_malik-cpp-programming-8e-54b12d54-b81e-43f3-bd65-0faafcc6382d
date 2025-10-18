@@ -6,12 +6,16 @@ int main() {
     double payRate, totalHours;
     double gross, net, clothes, supplies, remaining, bonds, parents;
 
-    const double TAX = 0.14, CLOTHES = 0.10, SUPPLIES = 0.01, BONDS = 0.25, PARENTS = 0.50;
+    const double TAX = 0.14;
+    const double CLOTHES = 0.10;
+    const double SUPPLIES = 0.01;
+    const double BONDS = 0.25;
+    const double PARENTS = 0.50;
 
-    // Read exactly two numbers; autograder provides them
+    // Read exactly two numbers; NO prompts
     cin >> payRate >> totalHours;
 
-    // Interpret second input as TOTAL hours (not hours/week)
+    // Interpret second input as TOTAL hours (not hours per week)
     gross     = payRate * totalHours;
     net       = gross * (1 - TAX);
     clothes   = net * CLOTHES;
@@ -20,7 +24,7 @@ int main() {
     bonds     = remaining * BONDS;
     parents   = bonds * PARENTS;
 
-    // Print raw numbers only, one per line
+    // Output raw numbers only, one per line
     cout << setprecision(6);
     cout << gross    << '\n';
     cout << net      << '\n';
