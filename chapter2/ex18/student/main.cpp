@@ -3,49 +3,30 @@
 using namespace std;
 
 int main() {
-//Declare variables 
-double payRate, hoursPerWeek;
-double netIncome, grossIncome;
-double clothes, schoolSupplies, remaining, savingsBonds, 
-parentsBonds;
+    double payRate, hoursPerWeek;
+    double gross, net, clothes, supplies, remaining, bonds, parents;
 
-const double Tax_Rate = 0.14;
-const double Clothes_Rate = 0.10;
-const double Supplies_Rate = 0.01;
-const double Bonds_Rate = 0.25;
-const double Parents_Match = 0.50;
-const double weeks = 5;
-//Ask user for input
-cout << "Enter your hourly payrate: ";
-cin >> payRate;
+    const double TAX = 0.14, C = 0.10, S = 0.01, B = 0.25, P = 0.50;
+    const int WEEKS = 5;
 
-cout << "Enter your numver of hours: ";
-cin >> hoursPerWeek;
+    // Read exactly two numbers; NO prompts
+    cin >> payRate >> hoursPerWeek;
 
-//gross and net income calculation
-grossIncome = payRate * hoursPerWeek * weeks;
-netIncome = grossIncome * (1-Tax_Rate);
+    gross     = payRate * hoursPerWeek * WEEKS;
+    net       = gross * (1 - TAX);
+    clothes   = net * C;
+    supplies  = net * S;
+    remaining = net - (clothes + supplies);
+    bonds     = remaining * B;
+    parents   = bonds * P;
 
-
-//clothes and school supplies calculation
-clothes = netIncome * Clothes_Rate;
-schoolSupplies = netIncome * Supplies_Rate;
-
-//remaining calculation
-remaining = netIncome - (clothes + schoolSupplies);
-
-//savings and parents bonds 
-savingsBonds = remaining * Bonds_Rate;
-parentsBonds = savingsBonds * Parents_Match;
-
-//output statements
-cout << setprecision(6);
-  cout  << grossIncome    << endl;
-    cout  << netIncome      << endl;
-    cout  << clothes     << endl;
-    cout  << schoolSupplies << endl;
-    cout <<  savingsBonds     << endl;
-    cout  << parentsBonds     << endl;
-
-    return 0; 
+    // Print numbers ONLY, one per line. No fixed, just enough precision.
+    cout << setprecision(6);
+    cout << gross    << '\n';
+    cout << net      << '\n';
+    cout << clothes  << '\n';
+    cout << supplies << '\n';
+    cout << bonds    << '\n';
+    cout << parents  << '\n';
+    return 0;
 }
