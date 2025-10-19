@@ -1,24 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Test case 1
-Reason: Unable to find '['22345', '22500', '92.45', '125']' in the program's output.
-Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum selling price: $22345.00
-The maximum selling price: $22500.00
-The minimum commission: $7265.00
-The maximum commission: $10520.00
-.
-Error : AssertionError - Unable to find a number close enough to 92.45 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 20:41:08.795533
+Reason: None
+Timestamp: 2025-10-19 00:40:42.311635
 
 Status: FAILED!
 Check: 2
 Test: Test case 2
 Reason: Unable to find '['33648.3', '34216.1', '269.112', '458.36']' in the program's output.
-Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter the maximum to be added to the purchasing cost: Enter the salesperon's fixed commision: Enter the percentage of the commission: The minimum selling price: $33648.32
+Enter purchasing cost of the car: Enter minimum to be added to the purchasing cost: Enter maximum to be added to the purchasing cost: Enter salesperson's fixed commission: Enter percentage of the commission (as a percent, e.g., 30 for 30%): The minimum selling price: $33648.32
 The maximum selling price: $34216.12
-The minimum commission: $21466.19
-The maximum commission: $40390.97
+The minimum commission: $269.11
+The maximum commission: $458.36
 .
 Error : AssertionError - Unable to find a number close enough to 33648.3 (+/-0.00) in the program's output.
-Timestamp: 2025-10-18 20:41:08.797825
+Timestamp: 2025-10-19 00:40:42.313929
