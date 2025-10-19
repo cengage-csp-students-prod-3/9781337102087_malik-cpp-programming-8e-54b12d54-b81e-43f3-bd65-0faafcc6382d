@@ -3,43 +3,46 @@
 using namespace std;
 
 int main() {
-//declare variables
-double carCost;
-double minAdd;
-double maxAdd;
-double fixedCom;
-double commissionP;
-double maxSellingP;
-double minSellingP;
-double minCommision;
-double maxCommision;
+    // Declare variables
+    double carCost;
+    double minAdd;
+    double maxAdd;
+    double fixedComm;
+    double percentComm;
 
-//User Input
-cout << "Enter purchasing cost of the car: ";
-cin >> carCost;
-cout << "Enter minimum to be added to the purchasing cost: ";
-cin >> minAdd;
-cout << "Enter the maximum to be added to the purchasing cost: ";
-cin >> maxAdd;
-cout << "Enter the salesperon's fixed commision: ";
-cin >> fixedCom;
-cout << "Enter the percentage of the commission: ";
-cin >> commissionP; 
+    // User input
+    cout << "Enter purchasing cost of the car: ";
+    cin >> carCost;
 
-//min and max auto sales price
-minSellingP = carCost + minAdd;
-maxSellingP = carCost + maxAdd;
+    cout << "Enter minimum to be added to the purchasing cost: ";
+    cin >> minAdd;
 
-//Salesperson's commision range
-minCommision = fixedCom + commissionP * (minSellingP-carCost);
-maxCommision = fixedCom + commissionP * (maxSellingP-carCost);
-//output
-cout << fixed << setprecision(2);
-cout << "The minimum selling price: $" << minSellingP << endl;
-cout << "The maximum selling price: $" << maxSellingP << endl;
-cout << "The minimum commission: $" << minCommision << endl;
-cout << "The maximum commission: $" << maxCommision << endl;
+    cout << "Enter maximum to be added to the purchasing cost: ";
+    cin >> maxAdd;
 
-   
+    cout << "Enter salesperson's fixed commission: ";
+    cin >> fixedComm;
+
+    cout << "Enter percentage of the commission (as a percent, e.g., 30 for 30%): ";
+    cin >> percentComm;
+
+    // Convert percent to decimal
+    percentComm = percentComm / 100.0;
+
+    // Selling prices
+    double minSelling = carCost + minAdd;
+    double maxSelling = carCost + maxAdd;
+
+    // Commissions
+    double minCommission = fixedComm + percentComm * (minSelling - carCost);
+    double maxCommission = fixedComm + percentComm * (maxSelling - carCost);
+
+    // Output
+    cout << fixed << setprecision(2);
+    cout << "The minimum selling price: $" << minSelling << endl;
+    cout << "The maximum selling price: $" << maxSelling << endl;
+    cout << "The minimum commission: $" << minCommission << endl;
+    cout << "The maximum commission: $" << maxCommission << endl;
+
     return 0;
 }
