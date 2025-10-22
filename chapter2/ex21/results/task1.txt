@@ -1,27 +1,20 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Test case 1
-Reason: Unable to find '['a number written in scientific notation that starts with 6.25 (i.e. 6.25602e-09)']' in the program's output.
-Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 4012441621531567666273575533433045545560300700646627352840871821860502391279245932309567047448067547074823139008842675590247210728457967341908607541308261187563244072725748754529331023955468695918914568192.000000
-.
-Error : AssertionError - Unable to find 6\.25\d+.\- in the program's output.
-Timestamp: 2025-10-22 23:29:15.030501
+Reason: None
+Timestamp: 2025-10-22 23:43:55.755103
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Test case 2
-Reason: Unable to find '['a number written in scientific notation that starts with 2.158 (i.e. 2.15855e-05)']' in the program's output.
-Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 10568214951925531215372128649042198964946587733205686500136994864604375438282092242934700015500592024764344552756888419664998547324926567363095823249503877389979217407704118497967739748028274258042513891786752.000000
-.
-Error : AssertionError - Unable to find 2\.158\d+.\- in the program's output.
-Timestamp: 2025-10-22 23:29:15.032710
+Reason: None
+Timestamp: 2025-10-22 23:43:55.757208
 
 Status: FAILED!
 Check: 3
 Test: Test case 3
 Reason: Unable to find '['66.7']' in the program's output.
-Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 1411726262608164944046592220837124500659411327343184375140865166727121212974945289683940209537969790682795569622520332269768824442481281386047670575937299318642161512136577111870073745849484199762045901035536384.000000
-.
+Enter mass of body one: Enter mass of body two: Enter distance between two bodies: Force (dynes): 6.670000e+0112142.
 Error : AssertionError - Unable to find 66\.7 in the program's output.
-Timestamp: 2025-10-22 23:29:15.034772
+Timestamp: 2025-10-22 23:43:55.759190
