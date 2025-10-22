@@ -3,18 +3,18 @@ Status: PASSED!
 Check: 1
 Test: Test case 1
 Reason: None
-Timestamp: 2025-10-22 23:43:55.755103
+Timestamp: 2025-10-22 23:52:15.265472
 
 Status: PASSED!
 Check: 2
 Test: Test case 2
 Reason: None
-Timestamp: 2025-10-22 23:43:55.757208
+Timestamp: 2025-10-22 23:52:15.267643
 
 Status: FAILED!
 Check: 3
 Test: Test case 3
 Reason: Unable to find '['66.7']' in the program's output.
-Enter mass of body one: Enter mass of body two: Enter distance between two bodies: Force (dynes): 6.670000e+0112142.
+Enter mass of body one: Enter mass of body two: Enter distance between two bodies: Force (dynes): 6.670000e+01/n.
 Error : AssertionError - Unable to find 66\.7 in the program's output.
-Timestamp: 2025-10-22 23:43:55.759190
+Timestamp: 2025-10-22 23:52:15.269648
