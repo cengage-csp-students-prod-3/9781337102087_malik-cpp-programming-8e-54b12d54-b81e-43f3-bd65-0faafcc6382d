@@ -1,6 +1,6 @@
 #include <iostream>
 #include <iomanip>
-#include <cmath>
+
 using namespace std;
 
 int main() {
@@ -20,7 +20,7 @@ cin >> d;
 f = (m1 * m2) / (d*d) * G;
 
 
-cout << setprecision(6);
+cout << fixed << setprecision(6);
 cout << "The force between the two bodies is: " << f << endl;
 
     // Write your main here
