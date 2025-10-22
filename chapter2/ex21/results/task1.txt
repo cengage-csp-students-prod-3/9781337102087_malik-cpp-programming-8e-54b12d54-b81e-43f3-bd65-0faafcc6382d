@@ -1,0 +1,27 @@
+
+Status: FAILED!
+Check: 1
+Test: Test case 1
+Reason: Unable to find '['a number written in scientific notation that starts with 6.25 (i.e. 6.25602e-09)']' in the program's output.
+Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 1.31777e-319
+.
+Error : AssertionError - Unable to find 6\.25\d+.\- in the program's output.
+Timestamp: 2025-10-22 23:25:26.934602
+
+Status: FAILED!
+Check: 2
+Test: Test case 2
+Reason: Unable to find '['a number written in scientific notation that starts with 2.158 (i.e. 2.15855e-05)']' in the program's output.
+Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 3.45194e-316
+.
+Error : AssertionError - Unable to find 2\.158\d+.\- in the program's output.
+Timestamp: 2025-10-22 23:25:26.936732
+
+Status: FAILED!
+Check: 3
+Test: Test case 3
+Reason: Unable to find '['66.7']' in the program's output.
+Enter mass of body one: Enter mass of body two: Enter distance between two bodies: The force between the two bodies is: 4.61784e-314
+.
+Error : AssertionError - Unable to find 66\.7 in the program's output.
+Timestamp: 2025-10-22 23:25:26.938769
