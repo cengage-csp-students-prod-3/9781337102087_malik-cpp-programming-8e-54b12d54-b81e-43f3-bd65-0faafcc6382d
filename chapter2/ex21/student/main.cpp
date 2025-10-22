@@ -17,10 +17,10 @@ cout << "Enter distance between two bodies: ";
 cin >> d;
 
 
-double f = (m1 * m2) / (d*d) * G;
+double f = G * (m1 * m2) / (d * d);
 
 cout << "Force (dynes): " << scientific <<
-setprecision(6) << f << '/n';
+setprecision(6) << f << "/n";
 
     // Write your main here
     return 0;
