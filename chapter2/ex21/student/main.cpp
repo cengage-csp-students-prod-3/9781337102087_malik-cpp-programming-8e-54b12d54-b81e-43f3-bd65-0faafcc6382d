@@ -20,7 +20,7 @@ cin >> d;
 double f = G * (m1 * m2) / (d * d);
 
 cout << "Force (dynes): " << scientific <<
-setprecision(6) << f << "/n";
+setprecision(6) << f << "\n";
 
     // Write your main here
     return 0;
