@@ -5,23 +5,22 @@ using namespace std;
 
 int main() {
 //declaring variables
-double m1,m2,d,f;
+double m1,m2,d;
 double const G = 6.67e-8;
 
 //user input 
 cout << "Enter mass of body one: ";
 cin >> m1;
 cout << "Enter mass of body two: ";
-cin >> m1;
+cin >> m2;
 cout << "Enter distance between two bodies: ";
 cin >> d;
 
 
-f = (m1 * m2) / (d*d) * G;
+double f = (m1 * m2) / (d*d) * G;
 
-
-cout << fixed << setprecision(6);
-cout << "The force between the two bodies is: " << f << endl;
+cout << "Force (dynes): " << scientific <<
+setprecision(6) << f << '/n';
 
     // Write your main here
     return 0;
