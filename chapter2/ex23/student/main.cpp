@@ -18,7 +18,7 @@ cin >> shareSold;
 //Stock Calc (short for calc)
 double invested = shareSold * buyP;
 double received = shareSold * sellP;
-double rate = received * 0.03;
+double rate =  (0.02 * invested) + (0.01 * received);
 double gainedORlost = (received - invested) - rate;
 
 //output
