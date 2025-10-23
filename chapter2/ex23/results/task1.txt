@@ -3,22 +3,22 @@ Status: FAILED!
 Check: 1
 Test: Test case 1
 Reason: Unable to find '['3335.79', '3750.54', '106.412', '414.748']' in the program's output.
-Enter the buying price of each share: Enter the selling price of each share: Enter the number of shares sold: Total amount invested: $ 3286.4900
-Total amount received: $ 3807.6500
-Total service charges: $ 103.8063
-Amount gained or lost: $ 417.3537
+Enter the buying price of each share: Enter the selling price of each share: Enter the number of shares sold: Total amount invested: $ 3335.7874
+Total amount received: $ 3750.5352
+Total service charges: $ 106.4121
+Amount gained or lost: $ 414.7479
 .
 Error : AssertionError - Unable to find a number close enough to 3335.79 (+/-0.00) in the program's output.
-Timestamp: 2025-10-23 01:38:17.809098
+Timestamp: 2025-10-23 16:56:02.427485
 
 Status: FAILED!
 Check: 2
 Test: Test case 2
 Reason: Unable to find '['25422.7', '6571.54', '475.779', '-18851.2']' in the program's output.
-Enter the buying price of each share: Enter the selling price of each share: Enter the number of shares sold: Total amount invested: $ 25047.0000
-Total amount received: $ 6671.6100
-Total service charges: $ 567.6561
-Amount gained or lost: $ -18943.0461
+Enter the buying price of each share: Enter the selling price of each share: Enter the number of shares sold: Total amount invested: $ 25422.7050
+Total amount received: $ 6571.5358
+Total service charges: $ 475.7791
+Amount gained or lost: $ -18851.1691
 .
 Error : AssertionError - Unable to find a number close enough to 25422.7 (+/-0.00) in the program's output.
-Timestamp: 2025-10-23 01:38:17.812003
+Timestamp: 2025-10-23 16:56:02.429774
