@@ -13,16 +13,16 @@ cin >> buyP;
 cout << "Enter the selling price of each share: ";
 cin >> sellP;
 cout << "Enter the number of shares sold: ";
-cin >> ShareSold; 
+cin >> shareSold;
 
 //Stock Calc (short for calc)
 double invested = shareSold * buyP;
 double received = shareSold * sellP;
-double rate = received * 0.3;
+double rate = received * 0.03;
 double gainedORlost = (received - invested) - rate;
 
 //output
-cout << setprecision(4);
+cout << fixed << setprecision(4);
 cout << "Total amount invested: $ " << invested << endl;
 cout << "Total amount received: $ " << received << endl;
 cout << "Total service charges: $ " << rate << endl;
