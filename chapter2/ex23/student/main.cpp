@@ -4,7 +4,6 @@ using namespace std;
 
 int main() {
 //declare variables
-double const FirmRate = 0.3;
 double buyP, sellP;
 int shareSold;
 
