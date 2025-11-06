@@ -28,7 +28,7 @@ int main()
          << bagSize / cost << endl;
     
     cout << "The cost of fertilizing per square foot is: $"
-         << area / cost << endl;
+         << cost / area << endl;
     return 0;
 }
 
