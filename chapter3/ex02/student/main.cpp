@@ -1,43 +1,42 @@
 #include <iomanip>
-
 #include <cmath>
+#include <iostream>
+using namespace std;
 
 int main()
 
-{}
+{
 
 double height;
-
-cout << "Volume of the cylinder = "
-
-<< PI * pow(radius, 2.0) * height << endl;
-
-cout << "Enter the height of the cylinder: ";
-
-cin >> radius;
-
-cout << endl;
-
-return 0;
-
+const double PI = 3.14159;
 double radius;
 
-cout << "Surface area: "
 
-<< 2 * PI * radius * height + 2 * PI * pow(radius, 2.0)
+cout << "Enter the height of the cylinder: ";
+cin >> height;
+cout << "Enter the radius of the base of the cylinder: ";
+cin >> radius; 
 
-<< endl;
+
+
+cout << endl;
 
 cout << fixed << showpoint << setprecision(2);
 
-cout << "Enter the radius of the base of the cylinder: ";
+cout << "Volume of the cylinder = " << PI * pow(radius, 2.0) * height << endl;
 
-cin >> height;
+
+cout << "Surface area: " << 2 * PI * radius * height + 2 * PI * pow(radius, 2.0)
+<< endl;
+
+;
+
 
 cout << endl;
 
-#include <iostream>
 
-const double PI = 3.14159;
 
-using namespace std;
+
+return 0;
+
+}
