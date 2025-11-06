@@ -1,20 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Cost per pound and per square foot correctly output test 1
-Reason: Unable to find '['0.36', '0.04']' in the program's output.
-Enter the amount of fertilizer, in pounds, in one bag: Enter the cost of the fertilizer bag: Enter the area, in square feet, that can be fertilized by one bag: The cost of the fertilizer per pound is: $2.75
-The cost of fertilizing per square foot is: $0.04
-.
-Error : AssertionError - Unable to find a number close enough to 0.36 (+/-0.00) in the program's output.
-Timestamp: 2025-11-06 21:29:21.949810
+Reason: None
+Timestamp: 2025-11-06 21:33:32.946526
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Cost per pound and per square foot correctly output test 2
-Reason: Unable to find '['0.80', '0.07']' in the program's output.
-Enter the amount of fertilizer, in pounds, in one bag: Enter the cost of the fertilizer bag: Enter the area, in square feet, that can be fertilized by one bag: The cost of the fertilizer per pound is: $1.25
-The cost of fertilizing per square foot is: $0.07
-.
-Error : AssertionError - Unable to find a number close enough to 0.80 (+/-0.00) in the program's output.
-Timestamp: 2025-11-06 21:29:21.951934
+Reason: None
+Timestamp: 2025-11-06 21:33:32.948564
