@@ -1,0 +1,12 @@
+
+Status: PASSED!
+Check: 1
+Test: Close `inFile`
+Reason: inFile.close() + ` was found in the program.None
+Timestamp: 2025-11-06 14:56:26.003753
+
+Status: PASSED!
+Check: 2
+Test: Close `outFile`
+Reason:     outFile.close(); + ` was found in the program.None
+Timestamp: 2025-11-06 14:56:26.004132

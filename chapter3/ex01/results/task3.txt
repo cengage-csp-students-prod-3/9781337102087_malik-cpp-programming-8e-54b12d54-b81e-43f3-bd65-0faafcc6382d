@@ -1,0 +1,12 @@
+
+Status: PASSED!
+Check: 1
+Test: Open *inData.txt* and associate with `inFile`
+Reason: 'inFile.open("inData.txt"); or ifstream inFile("inData.txt");' was found in the program output.None
+Timestamp: 2025-11-06 14:56:26.902821
+
+Status: PASSED!
+Check: 2
+Test: Open *outData.txt* and associate with `outFile`
+Reason: 'outFile.open("outData.txt"); or ofstream outFile("outData.txt");' was found in the program output.None
+Timestamp: 2025-11-06 14:56:26.903238

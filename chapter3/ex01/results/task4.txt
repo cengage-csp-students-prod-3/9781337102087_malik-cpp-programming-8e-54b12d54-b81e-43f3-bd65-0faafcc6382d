@@ -1,0 +1,12 @@
+
+Status: PASSED!
+Check: 1
+Test: `inFile` declared
+Reason: ifstream inFile + ` was found in the program.None
+Timestamp: 2025-11-06 14:56:27.240405
+
+Status: PASSED!
+Check: 2
+Test: `outFile` declared
+Reason: ofstream outFile + ` was found in the program.None
+Timestamp: 2025-11-06 14:56:27.240673
