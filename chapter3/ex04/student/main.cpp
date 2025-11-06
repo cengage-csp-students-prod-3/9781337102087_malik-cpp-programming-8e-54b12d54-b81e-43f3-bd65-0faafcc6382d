@@ -25,30 +25,9 @@ int main()
     
     
     cout << "The cost of the fertilizer per pound is: $"
-         << bagSize / cost << endl;
+         << cost / bagSize << endl;
     
     cout << "The cost of fertilizing per square foot is: $"
          << cost / area << endl;
     return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
