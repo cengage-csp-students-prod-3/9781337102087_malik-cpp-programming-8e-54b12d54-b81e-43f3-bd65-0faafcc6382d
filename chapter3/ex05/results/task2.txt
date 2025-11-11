@@ -1,42 +1,36 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933559
+Test: Run the program to produce *Ch3_Ex5Output.dat*
+Reason: None
+Timestamp: 2025-11-11 17:07:23.497700
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933684
+Test: Check *Ch3_Ex5Output.dat* for correct data, line 1
+Reason: Robert Parker 13333.32 + ` was found in the program.None
+Timestamp: 2025-11-11 17:07:23.497970
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933766
+Test: Check *Ch3_Ex5Output.dat* for correct data, line 2
+Reason: Harry Longabaugh 100740.74 + ` was found in the program.None
+Timestamp: 2025-11-11 17:07:23.498152
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933835
+Test: Check *Ch3_Ex5Output.dat* for correct data, line 3
+Reason: Etna Place 79469.43 + ` was found in the program.None
+Timestamp: 2025-11-11 17:07:23.498341
 
-Status: FAILED!
+Status: PASSED!
 Check: 5
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933900
+Test: Did not hard code values into the program
+Reason: 13333.32 + ` was found in the program.None
+Timestamp: 2025-11-11 17:07:23.498543
 
-Status: FAILED!
+Status: PASSED!
 Check: 6
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-11 17:04:25.933965
+Test: Did not hard code the output into *Ch3_Ex5Output.dat*
+Reason: Andrew Miller 69079.36 + ` was found in the program.None
+Timestamp: 2025-11-11 17:07:23.498853
