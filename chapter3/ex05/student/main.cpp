@@ -7,8 +7,8 @@ using namespace std;
 
 int main() {
 string inputFileName;
-ifstream infile;
-outstream outfile;
+ifstream inFile;
+ofstream outFile;
 
 
 cout << "Enter name of the input file: ";
@@ -18,7 +18,7 @@ inFile.open(inputFileName);
 
 
 if (!inFile) {
-cout << "Error could not open file" << endl;
+cout << "Error: could not open file" << endl;
 return 1;
 }
 
