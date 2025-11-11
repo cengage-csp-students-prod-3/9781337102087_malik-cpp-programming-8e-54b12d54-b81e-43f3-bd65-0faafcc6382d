@@ -1,18 +1,14 @@
 
 Status: FAILED!
 Check: 1
-Test: Correct interest output test 1
-Reason: Unable to find '['856.83']' in the program's output.
-Enter net balance, payment, days in billing cycle, days before billing cycle and interest rate: Interest: 929.2600
-.
-Error : AssertionError - Unable to find a number close enough to 856.83 (+/-0.00) in the program's output.
-Timestamp: 2025-11-11 17:59:22.082543
+Test: 
+Reason: 
+Error : RuntimeError - There was an issue compiling the c++ files.
+Timestamp: 2025-11-11 18:02:43.596054
 
 Status: FAILED!
 Check: 2
-Test: Correct interest output test 2
-Reason: Unable to find '['3080.38']' in the program's output.
-Enter net balance, payment, days in billing cycle, days before billing cycle and interest rate: Interest: 3125.0498
-.
-Error : AssertionError - Unable to find a number close enough to 3080.38 (+/-0.00) in the program's output.
-Timestamp: 2025-11-11 17:59:22.084614
+Test: 
+Reason: 
+Error : RuntimeError - There was an issue compiling the c++ files.
+Timestamp: 2025-11-11 18:02:43.596222
