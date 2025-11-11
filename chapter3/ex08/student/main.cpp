@@ -30,7 +30,7 @@ double x = ((1 + desiredProfitRate) * merchandiseCost + totalExpenses) /
 cout << fixed << setprecision(2);
 
 cout << "\nThe merchandise should be marked up by approxinately " 
-<< x * 100 << "% to achive a 10% net profit after all expenses." << endl;
+<< (1 + x) * 100 << "% to achive a 10% net profit after all expenses." << endl;
 
     return 0;
 }
