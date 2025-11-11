@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
 
-double  mass, density, volume;
+double  mass, density;
 
 cout << "Enter mass in grams: ";
 cin >> mass;
