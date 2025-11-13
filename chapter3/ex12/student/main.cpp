@@ -15,7 +15,7 @@ cout << "Enter elapsed time (in hours and minutes): ";
 cin >> hours >> minutes;
 
 time = (hours + minutes/60);  
-distanceA = x * time;
+distanceA = x * time;           
 distanceB = y * time;
 
 shortestDistance = sqrt(distanceA * distanceA + distanceB * distanceB);
