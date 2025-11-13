@@ -1,8 +1,29 @@
 #include <iostream>
-
+#include <iomanip>
+#include <cmath>
 using namespace std;
 
 int main() {
-    // Write your main here
+double length, width, height, percent;
+double newLength, newWidth;
+
+cout << "Enter the length, width, and the height of the candy bar: ";
+cin >> length >> width >> height;
+
+cout << "Enter the amount of the reduced volume as a percentage: ";
+cin >> percent;
+
+double scalefactor = sqrt(1 - percent / 100);
+newLength = scaleFactor * length;
+
+
+
+
+
+cout << fixed << setprecision(2);
+
+cout << "The new dimensions of the candy bar is: " << newLength << " x "
+<< newWidth << " x " << height << endl;
+
     return 0;
 }
