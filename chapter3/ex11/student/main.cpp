@@ -13,11 +13,9 @@ cin >> length >> width >> height;
 cout << "Enter the amount of the reduced volume as a percentage: ";
 cin >> percent;
 
-double scalefactor = sqrt(1 - percent / 100);
+double scaleFactor = sqrt(1 - percent / 100);
 newLength = scaleFactor * length;
-
-
-
+newWidth = scaleFactor * width;
 
 
 cout << fixed << setprecision(2);
