@@ -1,14 +1,16 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 14:39:09.803875
+Test: Number and space for trees correctly output test 1
+Reason: None
+Timestamp: 2025-11-13 14:46:27.044249
 
 Status: FAILED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 14:39:09.804006
+Test: Number and space for trees correctly output test 2
+Reason: Unable to find '['1', '380.13']' in the program's output.
+Enter the length of the back side of the yard: Enter the radius of the tree: Enter the space required for each fully grown tree: The number of trees that can be planted: 1.73
+The total space that will be occupied by the fully grown trees: 655.91
+.
+Error : AssertionError - Unable to find a number close enough to 1 (+/-0.00) in the program's output.
+Timestamp: 2025-11-13 14:46:27.047621
