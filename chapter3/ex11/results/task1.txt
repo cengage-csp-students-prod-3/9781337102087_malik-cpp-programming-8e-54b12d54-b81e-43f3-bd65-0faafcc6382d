@@ -1,14 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 16:36:30.881794
+Test: Correct dimensions output test 1
+Reason: None
+Timestamp: 2025-11-13 18:26:27.869520
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 16:36:30.881954
+Test: Correct dimensions output test 2
+Reason: None
+Timestamp: 2025-11-13 18:26:27.871660
