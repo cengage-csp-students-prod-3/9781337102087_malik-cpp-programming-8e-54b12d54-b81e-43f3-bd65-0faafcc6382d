@@ -1,18 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Correct distance output test 1
-Reason: Unable to find '['244.51']' in the program's output.
-The average speed of both cars: Enter elapsed time (in hours and minutes): The shortest distance between the cars: 195.61
-.
-Error : AssertionError - Unable to find a number close enough to 244.51 (+/-0.00) in the program's output.
-Timestamp: 2025-11-13 19:21:22.938828
+Reason: None
+Timestamp: 2025-11-13 19:24:34.733030
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Correct distance output test 2
-Reason: Unable to find '['9.01']' in the program's output.
-The average speed of both cars: Enter elapsed time (in hours and minutes): The shortest distance between the cars: 0.00
-.
-Error : AssertionError - Unable to find a number close enough to 9.01 (+/-0.00) in the program's output.
-Timestamp: 2025-11-13 19:21:22.940718
+Reason: None
+Timestamp: 2025-11-13 19:24:34.735216
