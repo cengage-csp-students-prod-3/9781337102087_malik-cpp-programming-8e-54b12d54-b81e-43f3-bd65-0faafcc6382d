@@ -7,14 +7,14 @@ int main() {
 //Declare variables
 double x, y;
 double time, distanceA, distanceB, shortestDistance;
-int hours, minutes;
+double hours, minutes;
 
 cout << "The average speed of both cars: ";
 cin >> x >> y;
 cout << "Enter elapsed time (in hours and minutes): ";
 cin >> hours >> minutes;
 
-time = (hours + minutes/60);
+time = (hours + minutes/60);  
 distanceA = x * time;
 distanceB = y * time;
 
