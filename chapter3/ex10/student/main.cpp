@@ -18,8 +18,12 @@ int main()
     cout << "Enter the space required for each fully grown tree: ";
     cin >> spaceBetween;
 
+    double lengthPerTree = 2 * radius + spaceBetween;
+
+
     // Calculations
-    numberOfTrees = yardLength / (2 * radius + spaceBetween);
+    numberOfTrees = static_cast<int>(yardLength / lengthPerTree);
+
     totalSpace = numberOfTrees * (pi * radius * radius);
 
     // Display results with two decimals
