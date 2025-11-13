@@ -5,7 +5,8 @@ using namespace std;
 int main()
 {
     double yardLength, spaceBetween, radius;
-    double numberOfTrees, totalSpace;
+    double totalSpace;
+    int numberOfTrees;
     double pi = 3.14159;
 
 
