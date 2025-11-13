@@ -1,14 +1,20 @@
 
 Status: FAILED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 00:56:26.425849
+Test: Number and space for trees correctly output test 1
+Reason: Unable to find '['5', '1005.31']' in the program's output.
+Enter length of the yard: Enter required distance between trees: The number of trees that can be planted along the back side of their yard: 25.00
+The total space that will be occupied by the fully grown trees: 200.00
+.
+Error : AssertionError - Unable to find a number close enough to 5 (+/-0.00) in the program's output.
+Timestamp: 2025-11-13 00:59:38.982401
 
 Status: FAILED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-11-13 00:56:26.425970
+Test: Number and space for trees correctly output test 2
+Reason: Unable to find '['1', '380.13']' in the program's output.
+Enter length of the yard: Enter required distance between trees: The number of trees that can be planted along the back side of their yard: 8.00
+The total space that will be occupied by the fully grown trees: 88.00
+.
+Error : AssertionError - Unable to find a number close enough to 1 (+/-0.00) in the program's output.
+Timestamp: 2025-11-13 00:59:38.984551
