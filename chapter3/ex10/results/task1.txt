@@ -3,14 +3,10 @@ Status: PASSED!
 Check: 1
 Test: Number and space for trees correctly output test 1
 Reason: None
-Timestamp: 2025-11-13 14:46:27.044249
+Timestamp: 2025-11-13 15:05:25.926145
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Number and space for trees correctly output test 2
-Reason: Unable to find '['1', '380.13']' in the program's output.
-Enter the length of the back side of the yard: Enter the radius of the tree: Enter the space required for each fully grown tree: The number of trees that can be planted: 1.73
-The total space that will be occupied by the fully grown trees: 655.91
-.
-Error : AssertionError - Unable to find a number close enough to 1 (+/-0.00) in the program's output.
-Timestamp: 2025-11-13 14:46:27.047621
+Reason: None
+Timestamp: 2025-11-13 15:05:25.928231
