@@ -6,7 +6,7 @@ int main()
 {
     double yardLength, spaceBetween, radius;
     double numberOfTrees, totalSpace;
-    double pi = 3.14159
+    double pi = 3.14159;
 
 
     // Ask the user for inputs
@@ -15,11 +15,11 @@ int main()
     cout << "Enter the radius of the tree: ";
     cin >> radius;
     cout << "Enter the space required for each fully grown tree: ";
-    cin >> treeSpace;
+    cin >> spaceBetween;
 
     // Calculations
-    numberOfTrees = yardLength / (2 * radius + treeSpace);
-    totalSpace = numberOfTrees * (pi * radius * radius)
+    numberOfTrees = yardLength / (2 * radius + spaceBetween);
+    totalSpace = numberOfTrees * (pi * radius * radius);
 
     // Display results with two decimals
     cout << fixed << setprecision(2);
