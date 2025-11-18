@@ -11,7 +11,7 @@ cin >> input;
 if (input > 0)
 cout << "positive";
 else if (input < 0)
-cout << "Negative";
+cout << "negative";
 else if (input == 0)
 cout << "zero";
 
