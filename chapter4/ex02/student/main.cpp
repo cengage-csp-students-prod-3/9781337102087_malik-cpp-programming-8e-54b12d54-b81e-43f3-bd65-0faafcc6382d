@@ -27,7 +27,7 @@ if (input1 <= input2 && input1 <= input3) {
     
 //second if-block: checks if input 2 is the smallest
 
-if (input2 <= input1 && input2 <= input3) {
+else if (input2 <= input1 && input2 <= input3) {
 
     smallest = input2;
 
@@ -43,18 +43,19 @@ if (input2 <= input1 && input2 <= input3) {
 
 
 
-    if (input3 <= input1 && input3 <= input2) {
-      
+    else  {
+    
         smallest = input3;
 
         if (input1 <= input2) {
             middle = input1;
-            largest = input3;
+            largest = input2;
         }
 
         else 
+    
         {
-            middle = input3;
+            middle = input2;
             largest = input1;
         }
 
