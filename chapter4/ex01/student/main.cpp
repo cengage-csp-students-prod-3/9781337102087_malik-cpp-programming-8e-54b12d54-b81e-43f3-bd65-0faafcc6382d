@@ -3,6 +3,18 @@
 using namespace std;
 
 int main() {
-    // Write your main here
+double input;
+
+cout << "Enter a number: ";
+cin >> input;
+
+if (input > 0)
+cout << "positive";
+else if (input < 0)
+cout << "Negative";
+else if (input == 0)
+cout << "zero";
+
+    
     return 0;
 }
