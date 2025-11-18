@@ -1,0 +1,20 @@
+
+Status: PASSED!
+Check: 1
+Test: Positive test 1
+Reason: None
+Timestamp: 2025-11-18 18:13:57.449295
+
+Status: FAILED!
+Check: 2
+Test: Negative test 1
+Reason: Unable to find '['negative']' in the program's output.
+Enter a number: Negative.
+Error : AssertionError - Unable to find negative in the program's output.
+Timestamp: 2025-11-18 18:13:57.451428
+
+Status: PASSED!
+Check: 3
+Test: zero test 1
+Reason: None
+Timestamp: 2025-11-18 18:13:57.453427
