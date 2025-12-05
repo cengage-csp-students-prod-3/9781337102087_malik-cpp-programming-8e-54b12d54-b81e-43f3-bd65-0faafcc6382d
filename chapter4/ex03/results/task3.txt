@@ -1,0 +1,7 @@
+
+Status: PASSED!
+Check: 1
+Test: Prompt the user to enter an integer between 0 and 35
+Reason: Enter an integer between 0 and 35:
+    cout << "Enter an integer between 0 and 35: + ` was found in the program.None
+Timestamp: 2025-12-05 20:35:24.458495
