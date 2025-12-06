@@ -20,6 +20,7 @@ int main() {
     cout << fixed << showpoint << setprecision(2);
 
     if (disc > 0) {
+         cout << "The equation has two real roots." << endl;
         root1 = (-b + sqrt(disc)) / (2 * a);
         root2 = (-b - sqrt(disc)) / (2 * a);
 
@@ -27,6 +28,7 @@ int main() {
         cout << "Root 2 = " << root2 << endl;
     }
     else if (disc == 0) {
+        cout << "The equation has one repeated real root." << endl;
         root1 = -b / (2 * a);
 
         cout << "Root = " << root1 << endl;
@@ -39,7 +41,7 @@ int main() {
 
     return 0;
 
-    }
+}
 
 
 
