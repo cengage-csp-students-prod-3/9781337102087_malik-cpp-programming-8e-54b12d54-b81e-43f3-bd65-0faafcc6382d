@@ -6,7 +6,7 @@ int main() {
 int l1, l2, l3;
 int a, b, c;
 
-cout << "Enter the lenghts of three sides of the triangle: ";
+cout << "Enter the lengths of three sides of the triangle: ";
     cin >> l1 >> l2 >> l3;
     
 if (l1 >= l2 && l1 >= l3) {
@@ -27,10 +27,10 @@ if (l1 >= l2 && l1 >= l3) {
  }  
 
  if (c * c == a * a + b * b) {
-    cout << "It is a right triangle" << endl;
+    cout << "It is a right angled triangle" << endl;
  }
  else {
-    cout << "It is not a right triangle" << endl;
+    cout << "It is not a right angled triangle" << endl;
   }
     return 0;
 }
