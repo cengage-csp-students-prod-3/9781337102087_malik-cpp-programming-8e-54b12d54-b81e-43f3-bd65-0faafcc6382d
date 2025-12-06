@@ -20,14 +20,14 @@ int main() {
     cout << fixed << showpoint << setprecision(2);
 
     if (disc > 0) {
-        root1 = (-b + sqrt(disc)) / (a * 2);
-        root2 = (-b - sqrt(disc)) / (a * 2);
+        root1 = (-b + sqrt(disc)) / (2 * a);
+        root2 = (-b - sqrt(disc)) / (2 * a);
 
         cout << "Root 1 = " << root1 << endl;
         cout << "Root 2 = " << root2 << endl;
     }
     else if (disc == 0) {
-        root1 = -b / (a * 2);
+        root1 = -b / (2 * a);
 
         cout << "Root = " << root1 << endl;
     }
@@ -43,13 +43,3 @@ int main() {
 
 
 
-
-
-
-
-
-
-
-    // Write your main here
-    return 0;
-}
