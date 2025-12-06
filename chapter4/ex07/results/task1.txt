@@ -1,28 +1,35 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-06 20:20:12.204410
+Test: Complex roots case 1
+Reason: None
+Timestamp: 2025-12-06 20:24:23.021883
 
 Status: FAILED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-06 20:20:12.204570
+Test: Distinct real roots case 1
+Reason: Unable to find '['real', '-0.59', '-3.41']' in the program's output.
+Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root 1 = -0.59
+Root 2 = -3.41
+.
+Error : AssertionError - Unable to find real in the program's output.
+Timestamp: 2025-12-06 20:24:23.024030
 
 Status: FAILED!
 Check: 3
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-06 20:20:12.204685
+Test: Repeated roots case 1
+Reason: Unable to find '['repeated', '-0.50']' in the program's output.
+Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root = -0.50
+.
+Error : AssertionError - Unable to find repeated in the program's output.
+Timestamp: 2025-12-06 20:24:23.026094
 
 Status: FAILED!
 Check: 4
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-06 20:20:12.204762
+Test: Distinct real roots case 2
+Reason: Unable to find '['real', '-0.29', ' -1.71']' in the program's output.
+Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root 1 = -0.29
+Root 2 = -1.71
+.
+Error : AssertionError - Unable to find real in the program's output.
+Timestamp: 2025-12-06 20:24:23.028138
