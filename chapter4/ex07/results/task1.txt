@@ -3,33 +3,22 @@ Status: PASSED!
 Check: 1
 Test: Complex roots case 1
 Reason: None
-Timestamp: 2025-12-06 20:24:23.021883
+Timestamp: 2025-12-06 23:46:30.301295
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Distinct real roots case 1
-Reason: Unable to find '['real', '-0.59', '-3.41']' in the program's output.
-Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root 1 = -0.59
-Root 2 = -3.41
-.
-Error : AssertionError - Unable to find real in the program's output.
-Timestamp: 2025-12-06 20:24:23.024030
+Reason: None
+Timestamp: 2025-12-06 23:46:30.303384
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Repeated roots case 1
-Reason: Unable to find '['repeated', '-0.50']' in the program's output.
-Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root = -0.50
-.
-Error : AssertionError - Unable to find repeated in the program's output.
-Timestamp: 2025-12-06 20:24:23.026094
+Reason: None
+Timestamp: 2025-12-06 23:46:30.305372
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
 Test: Distinct real roots case 2
-Reason: Unable to find '['real', '-0.29', ' -1.71']' in the program's output.
-Enter the coefficient of a: Enter the coefficient of b: Enter the coefficient of c: Root 1 = -0.29
-Root 2 = -1.71
-.
-Error : AssertionError - Unable to find real in the program's output.
-Timestamp: 2025-12-06 20:24:23.028138
+Reason: None
+Timestamp: 2025-12-06 23:46:30.307392
