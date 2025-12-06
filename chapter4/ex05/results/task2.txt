@@ -1,27 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Side 1 test
-Reason: Unable to find '['It is a right angled triangle']' in the program's output.
-Enter the lenghts of three sides of the triangle: It is a right triangle
-.
-Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
-Timestamp: 2025-12-06 16:10:57.722542
+Reason: None
+Timestamp: 2025-12-06 16:14:37.304415
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Side 2 test
-Reason: Unable to find '['It is a right angled triangle']' in the program's output.
-Enter the lenghts of three sides of the triangle: It is a right triangle
-.
-Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
-Timestamp: 2025-12-06 16:10:57.724933
+Reason: None
+Timestamp: 2025-12-06 16:14:37.306525
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Side 3 test
-Reason: Unable to find '['It is a right angled triangle']' in the program's output.
-Enter the lenghts of three sides of the triangle: It is a right triangle
-.
-Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
-Timestamp: 2025-12-06 16:10:57.727148
+Reason: None
+Timestamp: 2025-12-06 16:14:37.308489
