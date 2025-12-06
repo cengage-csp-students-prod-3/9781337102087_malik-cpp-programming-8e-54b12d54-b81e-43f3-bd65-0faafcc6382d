@@ -1,0 +1,54 @@
+
+Status: FAILED!
+Check: 1
+Test: Right triangle test case 1
+Reason: Unable to find '['It is a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is a right triangle
+.
+Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.414716
+
+Status: FAILED!
+Check: 2
+Test: Not right triangle test case 1
+Reason: Unable to find '['It is not a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is not a right triangle
+.
+Error : AssertionError - Unable to find It is not a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.416797
+
+Status: FAILED!
+Check: 3
+Test: Right triangle test case 2
+Reason: Unable to find '['It is a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is a right triangle
+.
+Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.418772
+
+Status: FAILED!
+Check: 4
+Test: Side 1 test
+Reason: Unable to find '['It is a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is a right triangle
+.
+Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.420736
+
+Status: FAILED!
+Check: 5
+Test: Side 2 test
+Reason: Unable to find '['It is a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is a right triangle
+.
+Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.422690
+
+Status: FAILED!
+Check: 6
+Test: Side 3 test
+Reason: Unable to find '['It is a right angled triangle']' in the program's output.
+Enter the lenghts of three sides of the triangle: It is a right triangle
+.
+Error : AssertionError - Unable to find It is a right angled triangle in the program's output.
+Timestamp: 2025-12-06 16:10:57.424662
