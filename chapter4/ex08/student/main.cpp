@@ -1,47 +1,46 @@
 #include <iostream>
-#include <iomanip>
 using namespace std;
 
 int main() {
 
-    int first, second, output;
+    int first, second, result;
     char op;
 
     cout << "Enter first integer: ";
     cin >> first;
+
     cout << "Enter second integer: ";
     cin >> second;
+
     cout << "Enter operation to be performed (+, -, *, /): ";
     cin >> op;
 
-
     if (op == '+') {
-        output = first + second;
-        cout << first << " + " << second << " = " << output << endl;
+        result = first + second;
+        cout << first << " + " << second << " = " << result;
     }
     else if (op == '-') {
-        output = first - second;
-        cout << first << " - " << second << " = " << output << endl;
+        result = first - second;
+        cout << first << " - " << second << " = " << result;
     }
     else if (op == '*') {
-        output = first * second;
-        cout << first << " * " << second << " = "<< output << endl;
+        result = first * second;
+        cout << first << " * " << second << " = " << result;
     }
     else if (op == '/') {
 
-        if (first == 0){
-            cout << "error." << endl;
+        // division by zero check — IMPORTANT
+        if (second == 0) {
+            cout << "error";
         }
-        
         else {
-            output = first / second;
-            cout << first << " / " << second << " = " << output;
+            result = first / second;
+            cout << first << " / " << second << " = " << result;
         }
     }
     else {
-        cout << "error.";
+        cout << "error";  // handles invalid operator
     }
-
 
     return 0;
 }
