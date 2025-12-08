@@ -1,0 +1,9 @@
+
+Status: FAILED!
+Check: 1
+Test: Divide by 0 test 1
+Reason: Unable to find '['error']' in the program's output.
+Enter first number: Enter second number: Enter operation to be performed (+, -, /, *): 1.0 / 0.0 = inf
+.
+Error : AssertionError - Unable to find ERROR|Error|error in the program's output.
+Timestamp: 2025-12-08 23:56:03.505739
