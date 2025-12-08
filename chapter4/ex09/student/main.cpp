@@ -32,8 +32,8 @@ int main() {
         cout <<  first << " * " << second << " = " << output << endl;
     }
     else if (op == '/') {
-        if (first == 0) {
-            cout << "error." << endl;
+        if (second == 0) {
+            cout << "error" << endl;
         }
         else {
             output = first / second;
@@ -41,7 +41,7 @@ int main() {
         }
     }
     else {
-        cout << "error." << endl;
+        cout << "error" << endl;
     }
     return 0;
 }
