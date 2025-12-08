@@ -30,7 +30,7 @@ int main() {
     else if (op == '/') {
 
         if (first == 0){
-            cout << "error" << endl;
+            cout << "error." << endl;
         }
         
         else {
@@ -39,7 +39,7 @@ int main() {
         }
     }
     else {
-        cout << "error";
+        cout << "error.";
     }
 
 
