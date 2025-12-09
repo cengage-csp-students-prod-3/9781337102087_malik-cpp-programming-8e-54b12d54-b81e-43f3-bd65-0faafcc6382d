@@ -11,7 +11,7 @@ Money spent to buy savings bonds: $ 909.71
 Money spent by parents to buy additional savings bonds: $ 397.58
 .
 Error : AssertionError - Unable to find a number close enough to 1022.1 (+/-0.10) in the program's output.
-Timestamp: 2025-12-09 21:40:03.072461
+Timestamp: 2025-12-09 21:50:05.108149
 
 Status: FAILED!
 Check: 2
@@ -25,4 +25,4 @@ Money spent to buy savings bonds: $ 30.62
 Money spent by parents to buy additional savings bonds: $ 9.18
 .
 Error : AssertionError - Unable to find a number close enough to 34.40 (+/-0.00) in the program's output.
-Timestamp: 2025-12-09 21:40:03.074627
+Timestamp: 2025-12-09 21:50:05.110822
