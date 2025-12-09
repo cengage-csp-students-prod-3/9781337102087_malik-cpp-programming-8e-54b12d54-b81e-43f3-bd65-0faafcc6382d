@@ -6,7 +6,7 @@ Reason: Unable to find '['17.42']' in the program's output.
 Enter first number: Enter second number: Enter operation to be performed (+, -, /, *): 91. / 5.2 = 17.
 .
 Error : AssertionError - Unable to find a number close enough to 17.42 (+/-0.00) in the program's output.
-Timestamp: 2025-12-08 23:56:03.874422
+Timestamp: 2025-12-09 00:00:05.669555
 
 Status: FAILED!
 Check: 2
@@ -15,7 +15,7 @@ Reason: Unable to find '['52.38']' in the program's output.
 Enter first number: Enter second number: Enter operation to be performed (+, -, /, *): 5.4 * 9.7 = 52.
 .
 Error : AssertionError - Unable to find a number close enough to 52.38 (+/-0.00) in the program's output.
-Timestamp: 2025-12-08 23:56:03.876573
+Timestamp: 2025-12-09 00:00:05.671712
 
 Status: FAILED!
 Check: 3
@@ -24,7 +24,7 @@ Reason: Unable to find '['34.42']' in the program's output.
 Enter first number: Enter second number: Enter operation to be performed (+, -, /, *): 67. - 33. = 34.
 .
 Error : AssertionError - Unable to find a number close enough to 34.42 (+/-0.00) in the program's output.
-Timestamp: 2025-12-08 23:56:03.878585
+Timestamp: 2025-12-09 00:00:05.673734
 
 Status: FAILED!
 Check: 4
@@ -33,4 +33,4 @@ Reason: Unable to find '['3520.78']' in the program's output.
 Enter first number: Enter second number: Enter operation to be performed (+, -, /, *): -8.3e+02 + 4.4e+03 = 3.5e+03
 .
 Error : AssertionError - Unable to find a number close enough to 3520.78 (+/-0.00) in the program's output.
-Timestamp: 2025-12-08 23:56:03.880635
+Timestamp: 2025-12-09 00:00:05.675775
