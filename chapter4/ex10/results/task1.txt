@@ -1,28 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Test case 2
-Reason: Unable to find '['2201', '1892.86', '189.2', '18.9', '1022.1', '442.5']' in the program's output.
-Enter the per hour pay rate: Enter the number of hours worked for week 1: Enter the number of hours worked for week 2: Enter the number of hours worked for week 3: Enter the number of hours worked for week 4: Enter the number of hours worked for week 5: Enter the percent of net income spent to buy savings bonds: Total Income before tax: $ 2201.00
-Net Income: $ 1892.86
-Money spent on clothes and other accessories: $ 189.29
-Money spent on school supplies: $ 18.93
-Money spent to buy savings bonds: $ 909.71
-Money spent by parents to buy additional savings bonds: $ 397.58
-.
-Error : AssertionError - Unable to find a number close enough to 1022.1 (+/-0.10) in the program's output.
-Timestamp: 2025-12-09 21:50:05.108149
+Reason: None
+Timestamp: 2025-12-09 21:53:34.448517
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Test case 1
-Reason: Unable to find '['200', '172', '17.20', '1.72', '34.40', '10.13']' in the program's output.
-Enter the per hour pay rate: Enter the number of hours worked for week 1: Enter the number of hours worked for week 2: Enter the number of hours worked for week 3: Enter the number of hours worked for week 4: Enter the number of hours worked for week 5: Enter the percent of net income spent to buy savings bonds: Total Income before tax: $ 200.00
-Net Income: $ 172.00
-Money spent on clothes and other accessories: $ 17.20
-Money spent on school supplies: $ 1.72
-Money spent to buy savings bonds: $ 30.62
-Money spent by parents to buy additional savings bonds: $ 9.18
-.
-Error : AssertionError - Unable to find a number close enough to 34.40 (+/-0.00) in the program's output.
-Timestamp: 2025-12-09 21:50:05.110822
+Reason: None
+Timestamp: 2025-12-09 21:53:34.450762
