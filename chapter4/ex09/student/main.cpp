@@ -16,7 +16,7 @@ int main() {
     cin >> op;
 
     //adjusting output 
-    cout << showpoint << setprecision(2);
+    cout << fixed << showpoint << setprecision(2);
 
     //if statements
     if (op == '+') {
