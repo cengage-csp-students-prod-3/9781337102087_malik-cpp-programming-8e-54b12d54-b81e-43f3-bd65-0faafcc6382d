@@ -36,7 +36,7 @@ int main() {
     clothes = afterTax * clothesRate;
     supplies = afterTax * schoolRate;
     net = afterTax - (supplies + clothes);
-    bonds = net * bondRate/100;
+    bonds = afterTax * bondRate/100;
   
 
     //correct figure output
