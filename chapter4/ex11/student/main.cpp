@@ -26,7 +26,7 @@ int main() {
     if (noOfServiceYears <= 5) {
         bonus = noOfServiceYears * 10;
     }
-    else (noOfServiceYears > 5) {
+    else {
         bonus = noOfServiceYears * 20;
     }
     
@@ -41,7 +41,7 @@ int main() {
         additionalBonus = 0;
     }
    
-    monthlySalary = BaseSalary + additionalBonus + bonus;
+    monthlySalary = baseSalary + additionalBonus + bonus;
 
     cout << "Salesperson's monthly paycheck: $ " << monthlySalary << endl;
 
