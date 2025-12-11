@@ -38,11 +38,11 @@ int main() {
     }
 
 
-    if (payment >= 0.50) {
-        penalty = balence * 0.05:
+    if (percentagPaid >= 0.50) {
+        penalty = balence * 0.05;
     }
-    else if (payment >= 0.20 && payment < 0.50) {
-        penalty = balence * 0.10;
+    else if (precentagPaid >= 0.20 && payment < 0.50) {
+        penalty = balance * 0.10;
     }
     else {
         penalty = balance * 0.20;
