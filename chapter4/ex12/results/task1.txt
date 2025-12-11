@@ -1,14 +1,12 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-11 17:17:03.827820
+Test: Underpaid bill, test I
+Reason: None
+Timestamp: 2025-12-11 17:20:19.669716
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
-Test: 
-Reason: 
-Error : RuntimeError - There was an issue compiling the c++ files.
-Timestamp: 2025-12-11 17:17:03.827976
+Test: Full amount paid, test I
+Reason: None
+Timestamp: 2025-12-11 17:20:19.671756
