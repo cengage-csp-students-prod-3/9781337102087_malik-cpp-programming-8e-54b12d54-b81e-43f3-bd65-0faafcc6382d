@@ -39,12 +39,15 @@ int main() {
 
 
     if (percentagPaid >= 0.50) {
+         cout << "Half the bill was paid." << endl;
         penalty = balence * 0.05;
     }
     else if (precentagPaid >= 0.20 && payment < 0.50) {
+         cout << "Between 20% and 50% of the bill was paid." << endl;
         penalty = balance * 0.10;
     }
     else {
+       cout << "Less than 20% of the bill was paid." << endl;
         penalty = balance * 0.20;
     }
 
