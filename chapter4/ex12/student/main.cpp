@@ -1,8 +1,60 @@
 #include <iostream>
-
+#include <iomanip>
 using namespace std;
 
 int main() {
-    // Write your main here
+    // Declaring Variables
+    double billingAmount, payment;
+    double credit = 0.0;
+    double penalty = 0.0;
+
+    // User Imput
+    cout << "Enter the billing amount: ";
+    cin >> billingAmount;
+
+    cout << "Enter the payment amount: ";
+    cin >> payment;
+
+    // Output Adjusting
+    cout << fixed << showpoint << setprecision(2);
+
+
+    // Credit Calculation
+    double balance = billingAmount - payment;
+    double percentagePaid = payment / billingAmount;
+
+    // Paid in Full If statements
+    if (payment == billingAmount) {
+        cout << "Thank you for paying the full amount." << endl;
+        
+        credit = billingAmount * 0.01;
+        if (credit > 10) 
+        credit = 10;
+
+        cout << "You will receive: $ " << credit << 
+        " credit on your next bill." << endl;
+
+        return 0;
+    }
+
+
+    if (payment >= 0.50) {
+        penalty = balence * 0.05:
+    }
+    else if (payment >= 0.20 && payment < 0.50) {
+        penalty = balence * 0.10;
+    }
+    else {
+        penalty = balance * 0.20;
+    }
+
+    double balanceWithPenalty = balance + penalty;
+
+        cout << "The penalty added to the next bill is: $ " << 
+        penalty << endl;
+        cout << "The unpaid balance including the penalty is: $ " << 
+        balanceWithPenalty << endl; 
+    
+
     return 0;
 }
