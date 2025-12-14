@@ -1,27 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Single-story least amount
-Reason: Unable to find '['The price per square foot of the single-story model is the least']' in the program's output.
-Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the single-story is the least.
-.
-Error : AssertionError - Unable to find The price per square foot of the single-story model is the least in the program's output.
-Timestamp: 2025-12-14 20:54:21.841393
+Reason: None
+Timestamp: 2025-12-14 21:04:19.465070
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Split-entry least amount
-Reason: Unable to find '['The price per square foot of the split-entry model is the least']' in the program's output.
-Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the split-entry is the least.
-.
-Error : AssertionError - Unable to find The price per square foot of the split-entry model is the least in the program's output.
-Timestamp: 2025-12-14 20:54:21.845135
+Reason: None
+Timestamp: 2025-12-14 21:04:19.467159
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Colonial least amount
-Reason: Unable to find '['The price per square foot of the colonial model is the least']' in the program's output.
-Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the colonial is the least.
-.
-Error : AssertionError - Unable to find The price per square foot of the colonial model is the least in the program's output.
-Timestamp: 2025-12-14 20:54:21.847616
+Reason: None
+Timestamp: 2025-12-14 21:04:19.469116

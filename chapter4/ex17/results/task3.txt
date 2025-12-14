@@ -1,9 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: All three models tie for least amount
-Reason: Unable to find '['The price per square foot all three models are the same']' in the program's output.
-Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of all three models are the same.
-.
-Error : AssertionError - Unable to find The price per square foot all three models are the same in the program's output.
-Timestamp: 2025-12-14 20:54:22.724653
+Reason: None
+Timestamp: 2025-12-14 21:04:20.131788

@@ -3,19 +3,16 @@ Status: PASSED!
 Check: 1
 Test: Colonial and single-story tie for least amount
 Reason: None
-Timestamp: 2025-12-14 20:54:22.305917
+Timestamp: 2025-12-14 21:04:19.819548
 
 Status: PASSED!
 Check: 2
 Test: Colonial and split-entry tie for least amount
 Reason: None
-Timestamp: 2025-12-14 20:54:22.308441
+Timestamp: 2025-12-14 21:04:19.821661
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Single-story and split-entry tie for least amount
-Reason: Unable to find '['The price per square foot of the single-story and split-entry models tie for the least']' in the program's output.
-Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the split-entry and single-story models tie for the least.
-.
-Error : AssertionError - Unable to find The price per square foot of the single-story and split-entry models tie for the least in the program's output.
-Timestamp: 2025-12-14 20:54:22.312120
+Reason: None
+Timestamp: 2025-12-14 21:04:19.823636
