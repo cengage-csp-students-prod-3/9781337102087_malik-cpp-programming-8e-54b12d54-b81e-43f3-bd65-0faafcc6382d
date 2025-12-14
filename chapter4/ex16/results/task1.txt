@@ -1,0 +1,32 @@
+
+Status: FAILED!
+Reason: Unable to run main.cpp
+Error: 'utf-8' codec can't decode byte 0xa8 in position 226: invalid start byte
+Timestamp: 2025-12-14 18:26:34.891778
+
+Status: FAILED!
+Reason: Unable to run main.cpp
+Error: 'utf-8' codec can't decode byte 0xa8 in position 226: invalid start byte
+Timestamp: 2025-12-14 18:26:34.891830
+
+Status: FAILED!
+Reason: Unable to run main.cpp
+Error: 'utf-8' codec can't decode byte 0x9a in position 230: invalid start byte
+Timestamp: 2025-12-14 18:26:34.893883
+
+Status: FAILED!
+Reason: Unable to run main.cpp
+Error: 'utf-8' codec can't decode byte 0x9a in position 230: invalid start byte
+Timestamp: 2025-12-14 18:26:34.893921
+
+Status: FAILED!
+Check: 3
+Test: Option 3 best - case 1
+Reason: Unable to find '['Option 3 is the best', '25000.0', '50000.0', '52800.0']' in the program's output.
+Enter the estimated number of copies sold: Enter the net price per copy: Royalties for option one: 25000.00
+Royalties for option two: 50000.00
+Royalties for option three: 10240.00
+The best option the author could choose would be: P
+.
+Error : AssertionError - Unable to find Option 3 is the best in the program's output.
+Timestamp: 2025-12-14 18:26:34.895908
