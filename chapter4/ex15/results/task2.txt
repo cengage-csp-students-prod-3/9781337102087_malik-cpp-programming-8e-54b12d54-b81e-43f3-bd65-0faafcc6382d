@@ -1,10 +1,6 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Over limit of 500 case 1
-Reason: Unable to find '['750', '500']' in the program's output.
-Enter account balance: Enter withdrawl amount: Insufficent Funds
-Withdrawl money for service charge of $25.00? (Y/N): Transaction cancelled
-.
-Error : AssertionError - Unable to find a number close enough to 750 (+/-0.00) in the program's output.
-Timestamp: 2025-12-14 15:47:57.318853
+Reason: None
+Timestamp: 2025-12-14 16:05:14.367829
