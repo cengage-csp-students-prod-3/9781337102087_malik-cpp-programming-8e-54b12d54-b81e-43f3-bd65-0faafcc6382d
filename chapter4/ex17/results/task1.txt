@@ -6,7 +6,7 @@ Reason: Unable to find '['The price per square foot of the single-story model is
 Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the single-story is the least.
 .
 Error : AssertionError - Unable to find The price per square foot of the single-story model is the least in the program's output.
-Timestamp: 2025-12-14 20:52:27.431054
+Timestamp: 2025-12-14 20:54:21.841393
 
 Status: FAILED!
 Check: 2
@@ -15,7 +15,7 @@ Reason: Unable to find '['The price per square foot of the split-entry model is 
 Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the split-entry is the least.
 .
 Error : AssertionError - Unable to find The price per square foot of the split-entry model is the least in the program's output.
-Timestamp: 2025-12-14 20:52:27.433093
+Timestamp: 2025-12-14 20:54:21.845135
 
 Status: FAILED!
 Check: 3
@@ -24,4 +24,4 @@ Reason: Unable to find '['The price per square foot of the colonial model is the
 Base Price of Colonial: $Area in Square Feet of Colonial: Base Price of Split-Entry: $Area in Square Feet of Split-Entry: Base Price of Single-Story: $Area in Square Feet of Single-Story: The price per square foot of the colonial is the least.
 .
 Error : AssertionError - Unable to find The price per square foot of the colonial model is the least in the program's output.
-Timestamp: 2025-12-14 20:52:27.435039
+Timestamp: 2025-12-14 20:54:21.847616
