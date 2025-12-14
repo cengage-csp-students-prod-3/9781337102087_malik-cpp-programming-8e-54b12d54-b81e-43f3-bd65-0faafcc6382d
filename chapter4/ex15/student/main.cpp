@@ -14,13 +14,13 @@ int main() {
     inFile >> balance;
     inFile.close();
 
-    cout << fixed << setprecision(2);
+    cout << fixed << showpoint << setprecision(2);
 
-    cout << "Enter account balance: ";
-    cin >> balance;
+    cout << "Account balance: $ " << balance << endl;
+    
 
     if (balance <= 0) {
-        cout << "Insufficent Funds" << endl;
+        cout << "Insufficient Funds" << endl;
         return 0;
     }
 
@@ -33,10 +33,10 @@ int main() {
         }
 
     
-    if (withdrawAmount < balance) {
+    if (withdrawAmount > balance) {
         char choice;
-        cout << "Insufficent Funds" << endl;
-        cout << "Withdrawl money for service charge of $25.00? (Y/N): ";
+        cout << "Insufficient Funds" << endl;
+        cout << "Withdrawal money for service charge of $25.00? (Y/N): ";
         cin >> choice;
 
         if (choice == 'y' || choice == 'Y') {
@@ -53,13 +53,13 @@ int main() {
     double oldBalance = balance;
     balance = balance - withdrawAmount - serviceCharge;
 
-    cout << "Balance before withdrawl: $" << oldBalance << endl;
-    cout << "Service Charge: $" << serviceCharge << endl;
-    cout << "Amount withdrawn: $" << withdrawAmount << endl;
-    cout << "Balance remaining: $" << balance << endl;
+    cout << "Balance before withdrawal: $ " << oldBalance << endl;
+    cout << "Service Charge: $ " << serviceCharge << endl;
+    cout << "Amount withdrawn: $ " << withdrawAmount << endl;
+    cout << "Balance remaining: $ " << balance << endl;
 
-    ofstream outFile("Ch4_Ex15_Data.txt");
-    cout << fixed << showpoint << setprecision(2);
+    ofstream outFile("Ch4_Ex15_Output.txt");
+    outFile << fixed << showpoint << setprecision(2);
     outFile << balance << endl;
     outFile.close();
 
