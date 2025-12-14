@@ -1,0 +1,16 @@
+
+Status: FAILED!
+Check: 1
+Test: Test case female
+Reason: Unable to find '['38.96', '27.83']' in the program's output.
+Enter 'm' or 'M' for male, 'f' or 'F' for female: Enter body weight (in pounds): Enter waist measurement at fullest point (in inches): Enter wrist measurement at fullest point (in inches): Enter hip measurement at fullest point (in inches): Enter forearm measurement at fullest point (in inches): Body fat: 25.98
+Body fat percentage: 18.56%
+.
+Error : AssertionError - Unable to find a number close enough to 38.96 (+/-0.01) in the program's output.
+Timestamp: 2025-12-14 23:37:09.994759
+
+Status: PASSED!
+Check: 2
+Test: Test case male
+Reason: None
+Timestamp: 2025-12-14 23:37:09.996915
