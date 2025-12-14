@@ -4,54 +4,56 @@
 using namespace std;
 
 int main() {
-    double colonialCost, colonialSqFt;
-    double splitCost, splitSqFt;
-    double singleCost, singleSqFt;
+    // Declaring variables
+    double colonial_Cost, colonial_SqFt;
+    double split_Entry_Cost, split_Entry_SqFt;
+    double single_Story_Cost, single_Story_SqFt;
 
     cout << "Base Price of Colonial: $";
-    cin >> colonialCost;
+    cin >> colonial_Cost;
     cout << "Area in Square Feet of Colonial: ";
-    cin >> colonialSqFt;
+    cin >> colonial_SqFt;
 
     cout << "Base Price of Split-Entry: $";
-    cin >> splitCost;
+    cin >> split_Entry_Cost;
     cout << "Area in Square Feet of Split-Entry: ";
-    cin >> splitSqFt;
+    cin >> split_Entry_SqFt;
 
     cout << "Base Price of Single-Story: $";
-    cin >> singleCost;
+    cin >> single_Story_Cost;
     cout << "Area in Square Feet of Single-Story: ";
-    cin >> singleSqFt;
+    cin >> single_Story_SqFt;
 
-    double colonialPSF = colonialCost / colonialSqFt;
-    double splitPSF = splitCost / splitSqFt;
-    double singlePSF = singleCost / singleSqFt;
+    // Correct cost per square foot calculations
+    double colonialPSF = colonial_Cost / colonial_SqFt;
+    double splitEntryPSF = split_Entry_Cost / split_Entry_SqFt;
+    double singleStoryPSF = single_Story_Cost / single_Story_SqFt;
 
-    cout << fixed << setprecision(2);
+    cout << fixed << showpoint << setprecision(2);
 
-    // All equal
-    if (colonialPSF == splitPSF && colonialPSF == singlePSF) {
-        cout << "The price per square foot of all three models are the same." << endl;
+    // All three tie
+    if (colonialPSF == splitEntryPSF && colonialPSF == singleStoryPSF) {
+        cout << "The price per square foot all three models are the same." << endl;
     }
-    // One cheapest
-    else if (colonialPSF < splitPSF && colonialPSF < singlePSF) {
-        cout << "The price per square foot of the colonial is the least." << endl;
+    // One model is least
+    else if (colonialPSF < splitEntryPSF && colonialPSF < singleStoryPSF) {
+        cout << "The price per square foot of the colonial model is the least." << endl;
     }
-    else if (splitPSF < colonialPSF && splitPSF < singlePSF) {
-        cout << "The price per square foot of the split-entry is the least." << endl;
+    else if (splitEntryPSF < colonialPSF && splitEntryPSF < singleStoryPSF) {
+        cout << "The price per square foot of the split-entry model is the least." << endl;
     }
-    else if (singlePSF < colonialPSF && singlePSF < splitPSF) {
-        cout << "The price per square foot of the single-story is the least." << endl;
+    else if (singleStoryPSF < colonialPSF && singleStoryPSF < splitEntryPSF) {
+        cout << "The price per square foot of the single-story model is the least." << endl;
     }
-    // Two tied
-    else if (colonialPSF == splitPSF) {
+    // Two models tie
+    else if (colonialPSF == splitEntryPSF) {
         cout << "The price per square foot of the colonial and split-entry models tie for the least." << endl;
     }
-    else if (colonialPSF == singlePSF) {
+    else if (colonialPSF == singleStoryPSF) {
         cout << "The price per square foot of the colonial and single-story models tie for the least." << endl;
     }
     else {
-        cout << "The price per square foot of the split-entry and single-story models tie for the least." << endl;
+        cout << "The price per square foot of the single-story and split-entry models tie for the least." << endl;
     }
 
     return 0;
