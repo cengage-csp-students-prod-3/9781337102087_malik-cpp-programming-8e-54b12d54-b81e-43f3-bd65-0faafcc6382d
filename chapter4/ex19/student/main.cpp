@@ -71,7 +71,7 @@ int main() {
     }
     else {
         cout << "The total revenue: " << totalRevenue << endl;
-        cout << "The loss: " << -net << endl;
+        cout << "The loss: " << net << endl;
     }
 
     return 0;
