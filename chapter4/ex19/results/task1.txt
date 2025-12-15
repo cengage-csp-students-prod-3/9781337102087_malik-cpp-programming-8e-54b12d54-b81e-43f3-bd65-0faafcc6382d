@@ -1,22 +1,18 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: 2 vegetables test 1
-Reason: Unable to find '['100.0', '-498.00']' in the program's output.
-Enter the total farm area in acres: Enter the number of vegetables (one or two) that the user wants to grow. Enter the portion (as a percentage) of the land used for the first vegetable: Enter the seed cost: Enter the plantation cost: Enter the fertilizing cost: Enter the labor cost: Enter the selling price per acre: Enter the second seed cost: Enter the second plantation cost: Enter the second fertilizing cost: Enter the second labor cost: Enter the second selling price per acre: The total revenue: 100.00
-The loss: 498.00
-.
-Error : AssertionError - Unable to find \-\$*498\.0 in the program's output.
-Timestamp: 2025-12-15 19:31:30.043328
+Reason: None
+Timestamp: 2025-12-15 19:36:24.378053
 
 Status: PASSED!
 Check: 2
 Test: 1 vegetable test 1
 Reason: None
-Timestamp: 2025-12-15 19:31:30.045609
+Timestamp: 2025-12-15 19:36:24.380385
 
 Status: PASSED!
 Check: 3
 Test: 2 vegetables test 2
 Reason: None
-Timestamp: 2025-12-15 19:31:30.047686
+Timestamp: 2025-12-15 19:36:24.382473
