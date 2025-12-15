@@ -1,0 +1,15 @@
+
+Status: FAILED!
+Check: 1
+Test: 10 to 19 rooms test 1
+Reason: Unable to find '['278.0', '15.0', '12', '3', '8506.8', '744.3', '9251.1']' in the program's output.
+Enter the cost of renting one room: Enter the number of rooms booked: Enter the number of days the rooms are booked: Enter the sales tax (as a percent): The cost of renting one room: 196.51
+The discount on each room as a percent: 0.35
+The number of rooms booked: 12
+The number of days the rooms are booked: 3
+The cost of the rooms: 6505.20
+The sales tax: 569.20
+The total billing amount: 7074.40
+.
+Error : AssertionError - Unable to find a number close enough to 278.0 (+/-0.10) in the program's output.
+Timestamp: 2025-12-15 22:36:08.918550
