@@ -3,26 +3,22 @@ Status: PASSED!
 Check: 1
 Test: Decreasing test 1
 Reason: None
-Timestamp: 2025-12-16 18:16:14.986608
+Timestamp: 2025-12-16 18:19:37.006197
 
 Status: PASSED!
 Check: 2
 Test: Increasing test 1
 Reason: None
-Timestamp: 2025-12-16 18:16:14.988684
+Timestamp: 2025-12-16 18:19:37.008251
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Vertical test 1
-Reason: Unable to find '['x = 2.00', 'vertical']' in the program's output.
-Input x one: Input y one : Input x two: Input y two: The line is vertical.
-Equation: x =  2.00
-.
-Error : AssertionError - Unable to find x = 2.00 in the program's output.
-Timestamp: 2025-12-16 18:16:14.990664
+Reason: None
+Timestamp: 2025-12-16 18:19:37.010320
 
 Status: PASSED!
 Check: 4
 Test: Horizontal test 1
 Reason: None
-Timestamp: 2025-12-16 18:16:14.992673
+Timestamp: 2025-12-16 18:19:37.012363
