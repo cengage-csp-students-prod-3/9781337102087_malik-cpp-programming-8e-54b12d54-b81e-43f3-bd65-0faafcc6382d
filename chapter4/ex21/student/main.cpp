@@ -21,7 +21,7 @@ int main() {
     // If L is a vertical line
     if (x1 == x2) {
         cout << "The line is vertical.\n";
-        cout << "Equation: x =  " << x1 << endl;
+        cout << "Equation: x = " << x1 << endl;
     }
 
     else {
