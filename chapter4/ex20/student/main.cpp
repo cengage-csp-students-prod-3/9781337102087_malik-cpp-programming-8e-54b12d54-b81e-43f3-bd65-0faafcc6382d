@@ -3,84 +3,53 @@
 using namespace std;
 
 int main() {
-    // Declare variables
-    int roomNum, daysBooked;
-    double roomPrice;
-    double salesTax;
-    double totalBilling = 0.0;
-    double totalRoomCost = 0.0;
+    int rooms, days;
+    double roomPrice, taxRate;
 
-    double single_room_cost = 0.0;
+    const double DISC_10 = 0.10;
+    const double DISC_20 = 0.20;
+    const double DISC_30 = 0.30;
+    const double EXTRA_DAYS = 0.05;
 
-    double discount = 0.0;
-
-
-    // discount constants
-    const double leastTen = 0.10;
-    const double leastTwenty = 0.20;
-    const double leastThirty = 0.30;
-    const double additionalDiscount = 0.05;
-
-
-    // User imput
     cout << "Enter the cost of renting one room: ";
     cin >> roomPrice;
     cout << "Enter the number of rooms booked: ";
-    cin >> roomNum;
+    cin >> rooms;
     cout << "Enter the number of days the rooms are booked: ";
-    cin >> daysBooked;
+    cin >> days;
     cout << "Enter the sales tax (as a percent): ";
-    cin >> salesTax;
+    cin >> taxRate;
 
-    cout << fixed << showpoint << setprecision(2);
+    cout << fixed << setprecision(2);
 
-    salesTax = salesTax / 100;
-    double roomWithTax = (roomPrice + (roomPrice * salesTax));
+    taxRate /= 100.0;
 
-    if (daysBooked < 3 && roomNum < 10) {
-        discount += 0;
-    }
-    else if (daysBooked >= 3 && roomNum < 10) {
-        discount += additionalDiscount;
-    }
-    else if (roomNum <= 10 && roomNum > 20 && daysBooked < 3) {
-        discount += leastTen;
-    }
-    else if (roomNum <= 10 && roomNum > 20 && daysBooked >= 3) {
-        discount += leastTen + additionalDiscount;
-    }
-    else if (roomNum <= 20 && roomNum > 30 && daysBooked < 3) {
-        discount += leastTwenty;
-    }
-    else if (roomNum <= 20 && roomNum > 30 && daysBooked >= 3) {
-        discount += leastTwenty + additionalDiscount;
-    }
-    else if (roomNum <= 30 && daysBooked < 3) {
-        discount += leastThirty;
-    }
-    else if (roomNum <= 30 && daysBooked >= 3) {
-        discount += leastThirty + additionalDiscount;
-    }
+    double discount = 0.0;
 
-    // cost of renting one room calculation
-    single_room_cost += roomWithTax - (discount * (roomPrice + (roomPrice * salesTax)));
+    // Room-based discount
+    if (rooms >= 30)
+        discount = DISC_30;
+    else if (rooms >= 20)
+        discount = DISC_20;
+    else if (rooms >= 10)
+        discount = DISC_10;
 
-    // total room cost (pre tax) calculation
-    totalRoomCost += daysBooked * (roomNum * (roomPrice - (roomPrice * discount)));
+    // Extra discount for days
+    if (days >= 3)
+        discount += EXTRA_DAYS;
 
-    // sales tax calculation
-    salesTax = totalRoomCost * salesTax;
+    double discountedRoomPrice = roomPrice * (1 - discount);
+    double totalRoomCost = discountedRoomPrice * rooms * days;
+    double tax = totalRoomCost * taxRate;
+    double totalBill = totalRoomCost + tax;
 
-    // total billing amount calculation 
-    totalBilling += salesTax + totalRoomCost;
-
-        cout << "The cost of renting one room: " << single_room_cost << endl;
-        cout << "The discount on each room as a percent: " << discount << endl;
-        cout << "The number of rooms booked: " << roomNum << endl;
-        cout << "The number of days the rooms are booked: " << daysBooked << endl;
-        cout << "The cost of the rooms: " << totalRoomCost << endl;
-        cout << "The sales tax: " << salesTax << endl; 
-        cout << "The total billing amount: " << totalBilling << endl;
+    cout << "The cost of renting one room: " << roomPrice << endl;
+    cout << "The discount on each room as a percent: " << discount * 100 << endl;
+    cout << "The number of rooms booked: " << rooms << endl;
+    cout << "The number of days the rooms are booked: " << days << endl;
+    cout << "The total cost of the rooms: " << totalRoomCost << endl;
+    cout << "The sales tax: " << tax << endl;
+    cout << "The total billing amount: " << totalBill << endl;
 
     return 0;
 }
