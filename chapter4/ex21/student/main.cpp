@@ -20,10 +20,8 @@ int main() {
 
     // If L is a vertical line
     if (x1 == x2) {
-        x1 = a;
-        
         cout << "The line is vertical.\n";
-        cout << "Equation: X =  " << x1 << endl;
+        cout << "Equation: x =  " << x1 << endl;
     }
 
     else {
@@ -31,14 +29,14 @@ int main() {
         double m = (y2 - y1) / (x2 - x1);
         double b = y1 - m * x1;
 
-        if (m > 0) {
-            cout << "Line is increasing.\n";
+        if (m == 0) {
+            cout << "The Line is horizontal.\n";
         }
-        else if (m == 0) {
-            cout << "Line is horizontal.\n";
+        else if (m > 0) {
+            cout << "The Line is increasing.\n";
         }
         else {
-            cout << "Line is decreasing.\n";
+            cout << "The Line is decreasing.\n";
         }
 
         cout << "The equation of the line: y = " << m << "x + " << b << endl; 
