@@ -1,36 +1,24 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: All positive in order case 1
-Reason: Unable to find '['2 99 134']' in the program's output.
-Imput three numbers: 2, 99, 134
-.
-Error : AssertionError - Unable to find 2 99 134 in the program's output.
-Timestamp: 2026-11-09 18:30:33.107957
+Reason: None
+Timestamp: 2026-11-09 18:33:38.596219
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: All positive not in order case 1
-Reason: Unable to find '['732 803 839']' in the program's output.
-Imput three numbers: 732, 803, 839
-.
-Error : AssertionError - Unable to find 732 803 839 in the program's output.
-Timestamp: 2026-11-09 18:30:33.110107
+Reason: None
+Timestamp: 2026-11-09 18:33:38.598335
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: All negative not in order case 1
-Reason: Unable to find '['-503 -489 -89']' in the program's output.
-Imput three numbers: -503, -489, -89
-.
-Error : AssertionError - Unable to find -503 -489 -89 in the program's output.
-Timestamp: 2026-11-09 18:30:33.112068
+Reason: None
+Timestamp: 2026-11-09 18:33:38.600382
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
 Test: Positive, negative and zero case 1 
-Reason: Unable to find '['-3435 0 8943']' in the program's output.
-Imput three numbers: -3435, 0, 8943
-.
-Error : AssertionError - Unable to find -3435 0 8943 in the program's output.
-Timestamp: 2026-11-09 18:30:33.114085
+Reason: None
+Timestamp: 2026-11-09 18:33:38.602374

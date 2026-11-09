@@ -48,7 +48,7 @@ int main() {
         third = num3;
     }
 
-    cout << first << ", " << second << ", " << third << endl; 
+    cout << first << " " << second << " " << third << endl; 
 
     return 0;
 }
